@@ -10,4 +10,4 @@
 
 Po kliknięciu GitHub pakuje plik, więc start pobierania może potrwać kilkanaście sekund.
 
-Zapisy zostają po podmianie na nowszą wersję. Teraz leży tu build 60.
+Zapisy zostają po podmianie na nowszą wersję. Teraz leży tu build 61.
