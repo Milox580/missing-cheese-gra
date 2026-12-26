@@ -1,0 +1,27 @@
+# Co nowego w grze
+
+### Build 61 (26 grudnia 2026)
+
+- **Akt I jest trudniejszy.** Elitarne koty są twardsze i szybsze, a po kilku minutach robi się tłoczniej.
+- **Samo farmienie sera już się nie opłaca.** Jeśli cel czeka, a Ty ponad 3 minuty tylko zbierasz, ser traci na wartości, a koty twardnieją. Zrobienie celu to cofa.
+- **Mniej skrzyń** po elitarnych kotach. Moneta Midasa wypada dużo rzadziej.
+- **Pociski blokują tarczownicy.** Innym kotom udaje się to rzadko.
+- **Górki:** zeskakujesz tylko unikiem (spacja).
+- **Gazeta po walce:** nic już nie zasłania tekstu, a wszystkie ikony widać.
+- **Intro** leci przy każdym starcie. Można je pominąć.
+
+### Build 60
+
+- **Akt II to teraz miasto robo-kotów:** neony, tramwaj, na który da się wskoczyć, i Wielki Kot-Zegar, który szuka szczurów.
+- **Nowe cele** w Aktach II i III. Pieczęcie zostały tylko w Akcie I.
+- **Arena się zmienia:** od fali 6 bywa zalana, ciemna albo z dziurą na środku. Doszła klatka z bestią, która bije każdego.
+- **Drzewo Klanu** pokazuje, ile ulepszenie daje łącznie i ile da następny poziom.
+- **Obronę sera w Norze można odpuścić** (dwa razy Esc), ale koty zabiorą wtedy do 120 sera.
+
+### Build 59
+
+- **Ubrania** narysowane od nowa.
+- **Wybór aktu** to znowu mapa, po której chodzi Lord.
+- **Nora:** nowy Stół Rodu, peryskop i minigry: kucie, gotowanie i rozbieranie robotów na części.
+- **Drzewo Klanu** ma od razu otwarte wszystkie gałęzie.
+- **Akt II** ma trudniejszy początek.
