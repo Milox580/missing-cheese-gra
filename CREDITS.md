@@ -1,0 +1,30 @@
+# Podziękowania
+
+## Ikony
+Ikony w folderze `icons/` pochodzą z **game-icons.net** (https://game-icons.net, repozytorium https://github.com/game-icons/icons),
+na licencji **Creative Commons Attribution 3.0** (https://creativecommons.org/licenses/by/3.0/). Zostały zrasteryzowane do 64x64 px
+i pomalowane na biało (kolorowane w grze). Autorzy: **Lorc**, **Delapouite**, **Sbed**, **Carl Olsen**.
+
+Użyte pliki: lorc/battle-axe, carl-olsen/crossbow, delapouite/slingshot, lorc/wizard-staff, lorc/thrown-daggers, delapouite/barricade, sbed/turret, sbed/spikes, delapouite/street-light, lorc/castle, lorc/cheese-wedge, lorc/cog, lorc/gems, lorc/scroll-unfurled, lorc/tombstone, lorc/gears, lorc/fire-bomb, lorc/snowflake-1, lorc/poison-bottle, lorc/bleeding-wound, lorc/mushroom, delapouite/toaster, delapouite/horseshoe, lorc/lantern, delapouite/robot-grab, lorc/crystal-shine, lorc/broadsword, lorc/scythe, lorc/anvil, lorc/ram, sbed/shield, sbed/battery-pack, sbed/medical-pack, lorc/radar-dish, lorc/campfire, lorc/crossed-swords, lorc/cannon, lorc/tinker, lorc/robot-golem, delapouite/rat, lorc/cat, lorc/hammer-nails
+
+## Reszta
+Grafika postaci, światła, dźwięk i muzyka generowane są kodem. Silnik: Godot 4.4 (MIT).
+
+## Grafika postaci
+
+Arkusze Władcy Rodu i kotów (`art/lord_sheet.png`, `art/cats_foes.png`, `art/cats_bosses.png`): dostarczone przez autora gry, przygotowane do gry (siatka pikseli, tło, kolory, klatki chodu) w trakcie produkcji.
+
+## Czcionki
+`fonts/naglowek.ttf` i `fonts/tekst.ttf` to zmienione wersje (skala, cyfry, połączone zestawy znaków) czcionek **New Rocker** (Pablo Impallari, Brenda Gallo, Rodrigo Fuenzalida)
+i **Grenze** (Omnibus-Type), na licencji SIL Open Font License 1.1. Pełne licencje: `fonts/OFL-NewRocker.txt`, `fonts/OFL-Grenze.txt`.
+
+## Muzyka i odgłosy otoczenia (music/)
+Własna synteza: tools/music.py, tools/songs.py, tools/amb.py. Melodie własne, wyjątek: „Pijany sternik” to aranżacja tradycyjnej szanty z XIX wieku (domena publiczna).
+
+## Głos
+Narrator i Wielki Ser: synteza mowy Piper, model `pl_PL-darkman-medium` (CC0), obróbka własna (`tools/glos.py`).
+
+Efekty w folderze `art/efekty/` pochodzą z **pixelfx** (https://github.com/patch-gg/pixelfx), licencja MIT, Copyright (c) 2026 patch-gg.
+Część z nich korzysta z kodu Hugo Dupreza / Sprite Fusion (MIT) i Hollow Crown, rehan-remade (MIT).
+- Dźwięki bicza: Superpowers Asset Packs (Pixel-boy, sparklinlabs), CC0.
+- Dźwięki grozy Aktów V i VI (`s_g5_*`): nagrania CC0 z opengameart.org (rubberduck, Darsycho, pauliuw, IgnasD, fvcalderan) w obróbce własnej i własna synteza (tools/dzwieki_groza5.py).
