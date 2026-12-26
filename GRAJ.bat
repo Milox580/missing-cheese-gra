@@ -27,7 +27,12 @@ function Skrot($p) {
 
 try {
     if (Get-Process -Name 'MissingCheese*' -ErrorAction SilentlyContinue) { Write-Host 'Gra juz jest wlaczona.'; Start-Sleep 3; return }
-    if (-not (Test-Path -LiteralPath (Join-Path $folder 'MissingCheese.exe'))) { Write-Host 'Poloz ten plik w folderze gry, obok MissingCheese.exe.'; Start-Sleep 8; return }
+    # Sam GRAJ.bat bez gry: instalacja. W pustym folderze tu, w zasmieconym (np. Pobrane) do podfolderu MissingCheese.
+    if (-not (Test-Path -LiteralPath (Join-Path $folder 'MissingCheese.exe'))) {
+        $inne = @(Get-ChildItem -LiteralPath $folder -Force | Where-Object { $_.FullName -ne $env:AKT_BAT })
+        if ($inne.Count -gt 0) { $folder = Join-Path $folder 'MissingCheese'; New-Item -ItemType Directory -Force -Path $folder | Out-Null }
+        Write-Host "Sciagam gre do: $folder (to chwile potrwa, raz)"
+    }
     Write-Host 'Sprawdzam, co nowego...'
     $wer = (Invoke-RestMethod "$api/commits/main" -TimeoutSec 10).sha
     $pliki = @((Invoke-RestMethod "$api/git/trees/${wer}?recursive=1" -TimeoutSec 10).tree | Where-Object { $_.type -eq 'blob' -and $_.path -ne '.gitattributes' })

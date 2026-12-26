@@ -1,6 +1,8 @@
 # The Legend of the Missing Cheese
 
-## [POBIERZ GRĘ (Windows)](https://github.com/Milox580/missing-cheese-gra/archive/refs/heads/main.zip)
+<p align="center"><a href="https://github.com/Milox580/missing-cheese-gra/archive/refs/heads/main.zip"><img src="pobierz.png" alt="POBIERZ GRĘ (Windows)" width="100%"></a></p>
+
+**Albo mniejsza droga:** pobierz sam [`GRAJ.bat`](https://github.com/Milox580/missing-cheese-gra/blob/main/GRAJ.bat) (ikona ze strzałką w dół po prawej), włóż do pustego folderu i odpal. Sam ściągnie całą grę.
 
 ## Pierwszy raz
 
