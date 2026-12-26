@@ -1,5 +1,10 @@
 # Co nowego w grze
 
+### Build 63 (27 grudnia 2026)
+
+- **Elity od razu widać:** złota obwódka i korona nad głową.
+- **Każda elita atakuje po swojemu:** strzela wachlarzem, doskakuje i wali w ziemię, rzuca bomby albo bije dużo szybciej (czerwone iskry). Przed atakiem mruga „!”.
+
 ### Build 62 (27 grudnia 2026)
 
 - **Prowadzenie za rękę** przy pierwszym wejściu do Nory: klikasz podświetlone okna po kolei i wiesz, co do czego służy.

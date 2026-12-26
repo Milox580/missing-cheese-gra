@@ -37,18 +37,13 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 62.
+Teraz leży tu build 63.
 
 ## Co nowego
 
-### Build 62 (27 grudnia 2026)
+### Build 63 (27 grudnia 2026)
 
-- **Prowadzenie za rękę** przy pierwszym wejściu do Nory: klikasz podświetlone okna po kolei i wiesz, co do czego służy.
-- **Kontrakty na wyprawę kosztują ser.** Na każdym widać koszt i nagrodę. Jak przerwiesz bieg od razu, ser wraca.
-- **Szafa w Norze** zmienia strój tego Lorda, którym grasz.
-- **Drzewo Klanu:** przyciski na dole pokazują opisy dla każdego z czterech Lordów.
-- **Statystyki dla autora** (tylko za Twoją zgodą).
-- **Gra mówi, że jest nowsza wersja.**
-- **GRAJ.bat** zamyka okno po włączeniu gry.
+- **Elity od razu widać:** złota obwódka i korona nad głową.
+- **Każda elita atakuje po swojemu:** strzela wachlarzem, doskakuje i wali w ziemię, rzuca bomby albo bije dużo szybciej (czerwone iskry). Przed atakiem mruga „!”.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
