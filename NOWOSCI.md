@@ -1,5 +1,15 @@
 # Co nowego w grze
 
+### Build 62 (27 grudnia 2026)
+
+- **Prowadzenie za rękę** przy pierwszym wejściu do Nory: klikasz podświetlone okna po kolei i wiesz, co do czego służy.
+- **Kontrakty na wyprawę kosztują ser.** Na każdym widać koszt i nagrodę. Jak przerwiesz bieg od razu, ser wraca.
+- **Szafa w Norze** zmienia strój tego Lorda, którym grasz.
+- **Drzewo Klanu:** przyciski na dole pokazują opisy dla każdego z czterech Lordów.
+- **Statystyki dla autora** (tylko za Twoją zgodą).
+- **Gra mówi, że jest nowsza wersja.**
+- **GRAJ.bat** zamyka okno po włączeniu gry.
+
 ### Build 61 (26 grudnia 2026)
 
 - **Akt I jest trudniejszy.** Elitarne koty są twardsze i szybsze, a po kilku minutach robi się tłoczniej.

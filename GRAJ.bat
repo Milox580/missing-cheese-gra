@@ -1,7 +1,7 @@
 <# :
 @echo off
 set "AKT_BAT=%~f0"
-powershell -NoProfile -ExecutionPolicy Bypass -Command "iex (Get-Content -Raw -LiteralPath $env:AKT_BAT)" & exit /b
+powershell -NoProfile -ExecutionPolicy Bypass -Command "iex (Get-Content -Raw -LiteralPath $env:AKT_BAT)" & exit
 #>
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
