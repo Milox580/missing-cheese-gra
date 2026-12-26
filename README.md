@@ -3,7 +3,7 @@
 ## [POBIERZ GRĘ (Windows)](https://github.com/Milox580/missing-cheese-gra/archive/refs/heads/main.zip)
 
 1. Pobierz zip i rozpakuj go cały.
-2. Odpal `MissingCheese.exe`. Reszta plików musi leżeć obok.
+2. Odpalaj `GRAJ.bat`: sam ściąga nowości (tylko zmienione pliki), a potem włącza grę. Bez internetu włącza od razu.
 3. Jeśli Windows pokaże niebieskie okno: „Więcej informacji”, potem „Uruchom mimo to”.
 
 `MissingCheese-DEV.exe` to ta sama gra z odblokowaną zawartością i menu testowym.
