@@ -1,12 +1,12 @@
 # The Legend of the Missing Cheese
 
-<p align="center"><a href="https://github.com/Milox580/missing-cheese-gra/blob/main/GRAJ.bat"><img src="pobierz.png" alt="POBIERZ GRĘ (GRAJ.bat, Windows)" width="100%"></a></p>
+<p align="center"><a href="https://github.com/Milox580/missing-cheese-gra/archive/refs/heads/start.zip"><img src="pobierz.png" alt="POBIERZ GRĘ (GRAJ.bat, Windows)" width="100%"></a></p>
 
 ## Pierwszy raz
 
-1. Kliknij **POBIERZ GRĘ** wyżej. Otworzy się strona pliku `GRAJ.bat`. Kliknij tam **ikonę ze strzałką w dół** (po prawej, nad kodem). To jeden mały plik.
-2. Włóż go do **pustego folderu** (np. `Gry\MissingCheese`).
-3. Odpal. Sam ściągnie całą grę (około 450 MB) i ją włączy. Zobaczysz okno z paskiem postępu.
+1. Kliknij **POBIERZ GRĘ** wyżej. Od razu pobierze się mały zip.
+2. Kliknij go prawym przyciskiem i wybierz **Wyodrębnij wszystkie**. W środku jest jeden plik: `GRAJ.bat`.
+3. Odpal `GRAJ.bat`. Sam ściągnie całą grę (około 450 MB) do tego folderu i ją włączy. Zobaczysz okno z paskiem postępu.
 
 Przeglądarka marudzi przy pobieraniu? Wybierz „Zachowaj”. Windows pokazuje niebieskie okno? „Więcej informacji”, potem „Uruchom mimo to”.
 

@@ -127,6 +127,8 @@ function Skrot($p) {
 
 try {
     if (Get-Process -Name 'MissingCheese*' -ErrorAction SilentlyContinue) { Pisz 'Gra już jest włączona.'; Poczekaj 3; return }
+    # Odpalone z wnętrza zipa: Windows wrzuca plik do Temp i gra by tam zginęła
+    if ($folder -match '\\AppData\\Local\\Temp\\') { $script:S.male = 'Kliknij zip prawym przyciskiem i wybierz: Wyodrębnij wszystkie.'; Pisz 'Najpierw rozpakuj zip, potem odpal GRAJ.bat'; Poczekaj 12; return }
     # Sam GRAJ.bat bez gry: instalacja. W pustym folderze tu, w zasmieconym (np. Pobrane) do podfolderu MissingCheese.
     if (-not (Test-Path -LiteralPath (Join-Path $folder 'MissingCheese.exe'))) {
         $inne = @(Get-ChildItem -LiteralPath $folder -Force | Where-Object { $_.FullName -ne $env:AKT_BAT })
