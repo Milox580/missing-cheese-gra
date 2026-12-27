@@ -1,5 +1,16 @@
 # Co nowego w grze
 
+### Build 69 (27 grudnia 2026)
+
+- **Samouczek Nory krok po kroku:** po każdej grze jedna nowa rzecz. Ekran gaśnie, świeci tylko to, co kliknąć, i jedno zdanie mówi po co. Każda nowa komnata też się przedstawia. Można pominąć.
+- **Kontrakty, wyzwanie i część tablicy otwierają się po kolei.** Dopóki są zamknięte, widać je na szaro z napisem, od której gry.
+- **Strażnik wychodzi z legowiska,** a nie z bramy. Jak śpi, oczy są zgaszone.
+- **Nowa zupa:** Kucharz rzuca składnikami, klikasz je w locie. Trwa 15 sekund. Worek to teraz trzy ciosy zamiast pięciu, za tyle samo doświadczenia.
+- **Lepsze skrzynki robią większe wrażenie:** im rzadsza nagroda, tym więcej światła, konfetti i złota.
+- **Łatwiej trafić myszą w szczury i rzeczy w Norze.** Szczur pod kursorem przystaje.
+- **Regał Rodu** jest poukładany w grupy, a wejście do krypt pasuje do reszty Sali.
+- **Wyzwanie pokazuje nagrodę,** a przy pierwszej budowli gra podpowiada, że można ją ulepszyć.
+
 ### Build 68 (27 grudnia 2026)
 
 - **Akt I i II zaczynają się łagodniej:** kotów i elit przybywa stopniowo, najpierw zdążysz zebrać kilka kart.

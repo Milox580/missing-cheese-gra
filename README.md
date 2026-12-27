@@ -39,14 +39,19 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 68.
+Teraz leży tu build 69.
 
 ## Co nowego
 
-### Build 68 (27 grudnia 2026)
+### Build 69 (27 grudnia 2026)
 
-- **Akt I i II zaczynają się łagodniej:** kotów i elit przybywa stopniowo, najpierw zdążysz zebrać kilka kart.
-- **Elity atakują po kolei,** a nie wszystkie naraz, i słabiej na początku biegu.
-- **Po śmierci widać, co naprawdę Cię dobiło:** tramwaj, pożar lasu, gejzer.
+- **Samouczek Nory krok po kroku:** po każdej grze jedna nowa rzecz. Ekran gaśnie, świeci tylko to, co kliknąć, i jedno zdanie mówi po co. Każda nowa komnata też się przedstawia. Można pominąć.
+- **Kontrakty, wyzwanie i część tablicy otwierają się po kolei.** Dopóki są zamknięte, widać je na szaro z napisem, od której gry.
+- **Strażnik wychodzi z legowiska,** a nie z bramy. Jak śpi, oczy są zgaszone.
+- **Nowa zupa:** Kucharz rzuca składnikami, klikasz je w locie. Trwa 15 sekund. Worek to teraz trzy ciosy zamiast pięciu, za tyle samo doświadczenia.
+- **Lepsze skrzynki robią większe wrażenie:** im rzadsza nagroda, tym więcej światła, konfetti i złota.
+- **Łatwiej trafić myszą w szczury i rzeczy w Norze.** Szczur pod kursorem przystaje.
+- **Regał Rodu** jest poukładany w grupy, a wejście do krypt pasuje do reszty Sali.
+- **Wyzwanie pokazuje nagrodę,** a przy pierwszej budowli gra podpowiada, że można ją ulepszyć.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
