@@ -1,5 +1,11 @@
 # Co nowego w grze
 
+### Build 68 (27 grudnia 2026)
+
+- **Akt I i II zaczynają się łagodniej:** kotów i elit przybywa stopniowo, najpierw zdążysz zebrać kilka kart.
+- **Elity atakują po kolei,** a nie wszystkie naraz, i słabiej na początku biegu.
+- **Po śmierci widać, co naprawdę Cię dobiło:** tramwaj, pożar lasu, gejzer.
+
 ### Build 67 (27 grudnia 2026)
 
 - **Nowy gracz zawsze zaczyna od Nory i Aktu I.** Menu na start ma jeden przycisk „Zacznij grę”, reszta pojawia się po pierwszej wyprawie.
