@@ -35,23 +35,21 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 - **Czego nie:** imienia, maila, plików z komputera.
 - **Gdzie:** do formularza Google autora. Wyniki widzi tylko on.
 - **Od builda 67 także:** jakie karty były do wyboru i co wziąłeś, przebieg walk z szefami, postęp konta w grze, moment wyjścia i Twoja ocena biegu.
+- **Wersja DEV:** nie wysyła nic.
 - **Wyłączenie:** Ustawienia, „Wysyłaj statystyki”. Klikniesz „Nie”, to nic nie leci.
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 69.
+Teraz leży tu build 70.
 
 ## Co nowego
 
-### Build 69 (27 grudnia 2026)
+### Build 70 (27 grudnia 2026)
 
-- **Samouczek Nory krok po kroku:** po każdej grze jedna nowa rzecz. Ekran gaśnie, świeci tylko to, co kliknąć, i jedno zdanie mówi po co. Każda nowa komnata też się przedstawia. Można pominąć.
-- **Kontrakty, wyzwanie i część tablicy otwierają się po kolei.** Dopóki są zamknięte, widać je na szaro z napisem, od której gry.
-- **Strażnik wychodzi z legowiska,** a nie z bramy. Jak śpi, oczy są zgaszone.
-- **Nowa zupa:** Kucharz rzuca składnikami, klikasz je w locie. Trwa 15 sekund. Worek to teraz trzy ciosy zamiast pięciu, za tyle samo doświadczenia.
-- **Lepsze skrzynki robią większe wrażenie:** im rzadsza nagroda, tym więcej światła, konfetti i złota.
-- **Łatwiej trafić myszą w szczury i rzeczy w Norze.** Szczur pod kursorem przystaje.
-- **Regał Rodu** jest poukładany w grupy, a wejście do krypt pasuje do reszty Sali.
-- **Wyzwanie pokazuje nagrodę,** a przy pierwszej budowli gra podpowiada, że można ją ulepszyć.
+- **Strażnik naprawdę śpi:** zamknięte oczy i chrapanie, dopóki nie narobisz hałasu. Otwarte oczy znaczą, że już czeka. Po wyjściu zostaje pusta dziura.
+- **Mocniejszy początek Aktu I** dla tych, co pokonali już dwóch Strażników: więcej kotów od pierwszej minuty, twardszych i mocniej bijących. Nowi dalej mają spokojniejszy start.
+- **Pierwszy raz przy Stole Rodu:** krótko, co jest czym, i od razu do gry.
+- **Danie, drużyna i sprzęt są zamknięte,** dopóki nie zbudujesz Kuchni, Koszar i Warsztatu.
+- **Wersja DEV nie wysyła statystyk** i o nie nie pyta.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

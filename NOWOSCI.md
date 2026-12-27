@@ -1,5 +1,13 @@
 # Co nowego w grze
 
+### Build 70 (27 grudnia 2026)
+
+- **Strażnik naprawdę śpi:** zamknięte oczy i chrapanie, dopóki nie narobisz hałasu. Otwarte oczy znaczą, że już czeka. Po wyjściu zostaje pusta dziura.
+- **Mocniejszy początek Aktu I** dla tych, co pokonali już dwóch Strażników: więcej kotów od pierwszej minuty, twardszych i mocniej bijących. Nowi dalej mają spokojniejszy start.
+- **Pierwszy raz przy Stole Rodu:** krótko, co jest czym, i od razu do gry.
+- **Danie, drużyna i sprzęt są zamknięte,** dopóki nie zbudujesz Kuchni, Koszar i Warsztatu.
+- **Wersja DEV nie wysyła statystyk** i o nie nie pyta.
+
 ### Build 69 (27 grudnia 2026)
 
 - **Samouczek Nory krok po kroku:** po każdej grze jedna nowa rzecz. Ekran gaśnie, świeci tylko to, co kliknąć, i jedno zdanie mówi po co. Każda nowa komnata też się przedstawia. Można pominąć.
