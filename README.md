@@ -13,7 +13,7 @@
 
 ## Następne razy
 
-Zawsze odpalaj `GRAJ.bat`. Sam ściąga nowości (tylko zmienione pliki) i włącza grę, a czarne okno się zamyka. Bez internetu włącza od razu. Zapisy zostają.
+Zawsze odpalaj `GRAJ.bat`. Pokaże okienko z paskiem postępu, ściągnie nowości (tylko zmienione pliki), włączy grę i samo się zamknie. Pierwsze odpalenie po buildzie 64 może jeszcze wyglądać po staremu. Bez internetu włącza od razu. Zapisy zostają.
 
 Jeśli wyjdzie nowsza wersja, kiedy grasz, gra napisze o tym na ekranie. Wtedy ją wyłącz i odpal `GRAJ.bat`.
 
@@ -37,13 +37,15 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 63.
+Teraz leży tu build 64.
 
 ## Co nowego
 
-### Build 63 (27 grudnia 2026)
+### Build 64 (27 grudnia 2026)
 
-- **Elity od razu widać:** złota obwódka i korona nad głową.
-- **Każda elita atakuje po swojemu:** strzela wachlarzem, doskakuje i wali w ziemię, rzuca bomby albo bije dużo szybciej (czerwone iskry). Przed atakiem mruga „!”.
+- **Szaleństwa to teraz coś za coś:** każde daje i zabiera, i zmienia sposób gry. Samo nie zabije, ale potrafi zostawić z 1 HP.
+- **Nowe okno aktualizacji:** z obrazkiem i paskiem. Jego zamknięcie nie wyłączy już gry.
+- **„Co nowego” w menu głównym.**
+- **Mniejszy dymek z łupem** i mniej nachalna strzałka celu (przygasa, żeby nie zasłaniać).
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

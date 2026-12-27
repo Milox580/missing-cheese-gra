@@ -1,5 +1,12 @@
 # Co nowego w grze
 
+### Build 64 (27 grudnia 2026)
+
+- **Szaleństwa to teraz coś za coś:** każde daje i zabiera, i zmienia sposób gry. Samo nie zabije, ale potrafi zostawić z 1 HP.
+- **Nowe okno aktualizacji:** z obrazkiem i paskiem. Jego zamknięcie nie wyłączy już gry.
+- **„Co nowego” w menu głównym.**
+- **Mniejszy dymek z łupem** i mniej nachalna strzałka celu (przygasa, żeby nie zasłaniać).
+
 ### Build 63 (27 grudnia 2026)
 
 - **Elity od razu widać:** złota obwódka i korona nad głową.
