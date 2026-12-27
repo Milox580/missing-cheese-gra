@@ -1,5 +1,9 @@
 # Co nowego w grze
 
+### Build 65 (27 grudnia 2026)
+
+- **Rozbieranie łapy o połowę krótsze:** 4 części zamiast 8, łatwiejsze i lepiej płatne. Czysta robota daje od razu całą technologię.
+
 ### Build 64 (27 grudnia 2026)
 
 - **Szaleństwa to teraz coś za coś:** każde daje i zabiera, i zmienia sposób gry. Samo nie zabije, ale potrafi zostawić z 1 HP.
