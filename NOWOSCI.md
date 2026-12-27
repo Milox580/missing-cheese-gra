@@ -1,5 +1,12 @@
 # Co nowego w grze
 
+### Build 67 (27 grudnia 2026)
+
+- **Nowy gracz zawsze zaczyna od Nory i Aktu I.** Menu na start ma jeden przycisk „Zacznij grę”, reszta pojawia się po pierwszej wyprawie.
+- **Samouczek tratwy** przy pierwszym Spływie: dokładanie desek, działko, ster, maszt. N pomija.
+- **Ocena po biegu:** Słabo, Tak sobie albo Super. Widać ją, jeśli zgodziłeś się wysyłać statystyki.
+- **Dokładniejsze statystyki:** gra wysyła też wybory kart, przebieg walk z szefami i moment wyjścia z gry. Dalej bez imienia, wyłączysz w Ustawieniach.
+
 ### Build 66 (27 grudnia 2026)
 
 - **Nory i tunele pod klawiszem E:** nie wciągają już same, gdy na nie wejdziesz.

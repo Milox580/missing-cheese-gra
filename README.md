@@ -34,19 +34,20 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 - **Co:** wynik i czas, z czym grałeś (Lord, broń, karty, relikty, łupy), ser i złom, kto Cię zabił i od czego obrywałeś, liczbę klatek, system, kartę graficzną, datę i losowy numer do odróżniania graczy.
 - **Czego nie:** imienia, maila, plików z komputera.
 - **Gdzie:** do formularza Google autora. Wyniki widzi tylko on.
+- **Od builda 67 także:** jakie karty były do wyboru i co wziąłeś, przebieg walk z szefami, postęp konta w grze, moment wyjścia i Twoja ocena biegu.
 - **Wyłączenie:** Ustawienia, „Wysyłaj statystyki”. Klikniesz „Nie”, to nic nie leci.
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 66.
+Teraz leży tu build 67.
 
 ## Co nowego
 
-### Build 66 (27 grudnia 2026)
+### Build 67 (27 grudnia 2026)
 
-- **Nory i tunele pod klawiszem E:** nie wciągają już same, gdy na nie wejdziesz.
-- **Brama Strażnika świeci z daleka** i ma podpis, a strzałka do celu jest większa.
-- **Handlarz Złomu drożeje** z czasem i po każdym kupionym relikcie. Ceny widać, gdy podejdziesz.
-- **Królewska peleryna** leży na Władcy jak trzeba.
+- **Nowy gracz zawsze zaczyna od Nory i Aktu I.** Menu na start ma jeden przycisk „Zacznij grę”, reszta pojawia się po pierwszej wyprawie.
+- **Samouczek tratwy** przy pierwszym Spływie: dokładanie desek, działko, ster, maszt. N pomija.
+- **Ocena po biegu:** Słabo, Tak sobie albo Super. Widać ją, jeśli zgodziłeś się wysyłać statystyki.
+- **Dokładniejsze statystyki:** gra wysyła też wybory kart, przebieg walk z szefami i moment wyjścia z gry. Dalej bez imienia, wyłączysz w Ustawieniach.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
