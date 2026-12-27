@@ -1,5 +1,29 @@
 # Co nowego w grze
 
+### Build 71 (27 grudnia 2026)
+
+**Gra we dwóch**
+
+- **Karty na podzielonym ekranie:** góra dla gracza 1, dół dla gracza 2. Każdy ma swoje trzy i wybieracie naraz.
+- **Pad robi więcej:** B wchodzi do jaskiń, handluje, głaszcze i obsługuje działo. Nad szczurem widać, co się da zrobić.
+- **Łatwiej trafić z pada:** strzał sam szuka kota, a gałka lekko dociąga.
+- **Leżący czołga się do kolegi.** Wstaje też sam po pokonaniu bossa i na koniec fali.
+- **Nikt nie chowa się pod paskami i mapą.** Pasek gracza 2 pokazuje też unik.
+- **Futro gracza 2** do wyboru, a pad drży tylko, gdy obrywa gracz 2.
+- **Na koniec:** kto ile bił, ile kotów, kto oberwał i kto ratował.
+
+**Żeby się nie nudziło**
+
+- Mniej więcej co minutę coś się dzieje na Wyprawie: deszcz ryb, ogórki, kocia potańcówka, gruby skarbnik, kot zdrajca i fale z pomysłem.
+- Zjedzone ryby wzmacniają koty, a skarbnik ucieka z jedną trzecią Twojego sera.
+- Elity rozpadają się na kawałki, a koty czasem komentują Twój zestaw.
+
+**Wygląd**
+
+- Władca nie zlewa się już w żółtą plamę, a drzewa i krzaki są spokojniejsze.
+
+**Statystyki:** ile obrażeń zadała każda broń, szczur i budowla, i jaki to procent całości.
+
 ### Build 70 (27 grudnia 2026)
 
 - **Strażnik naprawdę śpi:** zamknięte oczy i chrapanie, dopóki nie narobisz hałasu. Otwarte oczy znaczą, że już czeka. Po wyjściu zostaje pusta dziura.
