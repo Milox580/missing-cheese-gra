@@ -1,5 +1,18 @@
 # Co nowego w grze
 
+### Build 72 (28 grudnia 2026)
+
+- **Koniec szukania kotów.** Na Wyprawie na ekranie zawsze ktoś jest, a im dalej, tym więcej.
+- **Boss naprawdę pada:** drży, sypie iskrami i wali się na ziemię. Kto chce, podchodzi i słucha (E, na padzie B). Kto nie chce, gra dalej.
+- **Pogoda psuje się rzadziej:** w 3. i 7. minucie, potem co 4 minuty, zawsze na niecałą minutę.
+- **Dźwięk:** wybuchy już nie charczą, przy bossach jest ciszej, a szarżujący kot nie piszczy.
+- **Wybuchy obok siebie** nie zlewają się w białą plamę.
+- **Potańcówka ma sens:** tańczące koty dostają podwójnie, a rozbity głośnik wybucha i sypie serem.
+- **Gruby skarbnik** ma około trzy razy więcej życia i szybciej ucieka.
+- **Koty schodzą ze skał,** zamiast się na nich kręcić.
+- **Magnes** mówi, co robi: ściąga cały łup do Ciebie.
+- **Wygląd:** nowa mapa aktów, meble i zejście do krypt w tonie Nory, spokojniejszy zamek Rdzenia, krzaki zeszły z tratwy.
+
 ### Build 71 (27 grudnia 2026)
 
 **Gra we dwóch**

@@ -40,32 +40,21 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 71.
+Teraz leży tu build 72.
 
 ## Co nowego
 
-### Build 71 (27 grudnia 2026)
+### Build 72 (28 grudnia 2026)
 
-**Gra we dwóch**
-
-- **Karty na podzielonym ekranie:** góra dla gracza 1, dół dla gracza 2. Każdy ma swoje trzy i wybieracie naraz.
-- **Pad robi więcej:** B wchodzi do jaskiń, handluje, głaszcze i obsługuje działo. Nad szczurem widać, co się da zrobić.
-- **Łatwiej trafić z pada:** strzał sam szuka kota, a gałka lekko dociąga.
-- **Leżący czołga się do kolegi.** Wstaje też sam po pokonaniu bossa i na koniec fali.
-- **Nikt nie chowa się pod paskami i mapą.** Pasek gracza 2 pokazuje też unik.
-- **Futro gracza 2** do wyboru, a pad drży tylko, gdy obrywa gracz 2.
-- **Na koniec:** kto ile bił, ile kotów, kto oberwał i kto ratował.
-
-**Żeby się nie nudziło**
-
-- Mniej więcej co minutę coś się dzieje na Wyprawie: deszcz ryb, ogórki, kocia potańcówka, gruby skarbnik, kot zdrajca i fale z pomysłem.
-- Zjedzone ryby wzmacniają koty, a skarbnik ucieka z jedną trzecią Twojego sera.
-- Elity rozpadają się na kawałki, a koty czasem komentują Twój zestaw.
-
-**Wygląd**
-
-- Władca nie zlewa się już w żółtą plamę, a drzewa i krzaki są spokojniejsze.
-
-**Statystyki:** ile obrażeń zadała każda broń, szczur i budowla, i jaki to procent całości.
+- **Koniec szukania kotów.** Na Wyprawie na ekranie zawsze ktoś jest, a im dalej, tym więcej.
+- **Boss naprawdę pada:** drży, sypie iskrami i wali się na ziemię. Kto chce, podchodzi i słucha (E, na padzie B). Kto nie chce, gra dalej.
+- **Pogoda psuje się rzadziej:** w 3. i 7. minucie, potem co 4 minuty, zawsze na niecałą minutę.
+- **Dźwięk:** wybuchy już nie charczą, przy bossach jest ciszej, a szarżujący kot nie piszczy.
+- **Wybuchy obok siebie** nie zlewają się w białą plamę.
+- **Potańcówka ma sens:** tańczące koty dostają podwójnie, a rozbity głośnik wybucha i sypie serem.
+- **Gruby skarbnik** ma około trzy razy więcej życia i szybciej ucieka.
+- **Koty schodzą ze skał,** zamiast się na nich kręcić.
+- **Magnes** mówi, co robi: ściąga cały łup do Ciebie.
+- **Wygląd:** nowa mapa aktów, meble i zejście do krypt w tonie Nory, spokojniejszy zamek Rdzenia, krzaki zeszły z tratwy.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
