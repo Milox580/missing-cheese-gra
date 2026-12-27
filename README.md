@@ -38,19 +38,15 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 65.
+Teraz leży tu build 66.
 
 ## Co nowego
 
-### Build 65 (27 grudnia 2026)
+### Build 66 (27 grudnia 2026)
 
-- **Rozbieranie łapy o połowę krótsze:** 4 części zamiast 8, łatwiejsze i lepiej płatne. Czysta robota daje od razu całą technologię.
-
-### Build 64 (27 grudnia 2026)
-
-- **Szaleństwa to teraz coś za coś:** każde daje i zabiera, i zmienia sposób gry. Samo nie zabije, ale potrafi zostawić z 1 HP.
-- **Nowe okno aktualizacji:** z obrazkiem i paskiem. Jego zamknięcie nie wyłączy już gry.
-- **„Co nowego” w menu głównym.**
-- **Mniejszy dymek z łupem** i mniej nachalna strzałka celu (przygasa, żeby nie zasłaniać).
+- **Nory i tunele pod klawiszem E:** nie wciągają już same, gdy na nie wejdziesz.
+- **Brama Strażnika świeci z daleka** i ma podpis, a strzałka do celu jest większa.
+- **Handlarz Złomu drożeje** z czasem i po każdym kupionym relikcie. Ceny widać, gdy podejdziesz.
+- **Królewska peleryna** leży na Władcy jak trzeba.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

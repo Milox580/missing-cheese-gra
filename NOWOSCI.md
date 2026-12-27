@@ -1,5 +1,12 @@
 # Co nowego w grze
 
+### Build 66 (27 grudnia 2026)
+
+- **Nory i tunele pod klawiszem E:** nie wciągają już same, gdy na nie wejdziesz.
+- **Brama Strażnika świeci z daleka** i ma podpis, a strzałka do celu jest większa.
+- **Handlarz Złomu drożeje** z czasem i po każdym kupionym relikcie. Ceny widać, gdy podejdziesz.
+- **Królewska peleryna** leży na Władcy jak trzeba.
+
 ### Build 65 (27 grudnia 2026)
 
 - **Rozbieranie łapy o połowę krótsze:** 4 części zamiast 8, łatwiejsze i lepiej płatne. Czysta robota daje od razu całą technologię.
