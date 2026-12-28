@@ -1,5 +1,12 @@
 # Co nowego w grze
 
+### Build 76 (28 grudnia 2026)
+
+- **Nora na start ma trzy pokoje.** Reszta pojawia się, gdy grasz dalej, więc łatwiej się połapać.
+- **Moduły:** zamontowana część jest gotowa, gdy wrócisz z następnej wyprawy.
+- **Huta:** lawa zalewa naraz dużo więcej podłogi.
+- **Coop:** podpowiedzi sterowania na padzie znikają po 20 sekundach.
+
 ### Build 75 (28 grudnia 2026)
 
 - **Zbrojownia to osobny pokój w Norze.** Stoją tam cztery wielkie budowle. Podejdź, wciśnij E i wybierz część. Pokój otwiera się po 6 postawionych budowlach.

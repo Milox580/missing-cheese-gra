@@ -40,9 +40,16 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 75.
+Teraz leży tu build 76.
 
 ## Co nowego
+
+### Build 76 (28 grudnia 2026)
+
+- **Nora na start ma trzy pokoje.** Reszta pojawia się, gdy grasz dalej, więc łatwiej się połapać.
+- **Moduły:** zamontowana część jest gotowa, gdy wrócisz z następnej wyprawy.
+- **Huta:** lawa zalewa naraz dużo więcej podłogi.
+- **Coop:** podpowiedzi sterowania na padzie znikają po 20 sekundach.
 
 ### Build 75 (28 grudnia 2026)
 
