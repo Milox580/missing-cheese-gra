@@ -44,20 +44,12 @@ Teraz leży tu build 76.
 
 ## Co nowego
 
-### Build 76 (28 grudnia 2026)
+### Build 77 (28 grudnia 2026)
 
-- **Nora na start ma trzy pokoje.** Reszta pojawia się, gdy grasz dalej, więc łatwiej się połapać.
-- **Moduły:** zamontowana część jest gotowa, gdy wrócisz z następnej wyprawy.
-- **Huta:** lawa zalewa naraz dużo więcej podłogi.
-- **Coop:** podpowiedzi sterowania na padzie znikają po 20 sekundach.
-
-### Build 75 (28 grudnia 2026)
-
-- **Zbrojownia to osobny pokój w Norze.** Stoją tam cztery wielkie budowle. Podejdź, wciśnij E i wybierz część. Pokój otwiera się po 6 postawionych budowlach.
-- **Moduły:** plan znajdujesz na wyprawie, moduł wykuwasz w Warsztacie, montaż trwa chwilę i kosztuje grosze. Są też moduły pod konkretne ulepszenia: Moździerz, Rykoszet, prąd i jad.
-- **Huta:** lawa parzy cały czas, a nie co chwilę, i może wyjść prawie wszędzie. Za każdym razem zalewa inne miejsca.
-- **Peryskop:** nie ma już oddechu. Patrol strzela, a Ty zamykasz okiennice. Jeden pocisk i lusterko do wymiany.
-- **Noc i krypty:** lampy oświetlają postacie z jednej strony, a deszcz, śnieg i mgłę widać w ich świetle.
-- **GRAJ.bat** pokazuje Twoją i najnowszą wersję. Robi też obok skrót „Missing Cheese” z ikoną gry.
+- **Wygląd:** równe piksele, efekty walki z pikseli, koty-pomocnicy jako roboty, ciemniejsza i cieplejsza noc, pociski wrogów w jednym kolorze.
+- **Działko ze złomu:** szczur siedzi we włazie, a moduły i ulepszenia zmieniają jego wygląd.
+- **Peryskop:** zamiast okiennic są kraty, a wachtowy komentuje.
+- **Kocia łapa:** na końcu gra na pamięć, łapy są różne i wiadomo, skąd się wzięły.
+- **Odblokowane rzeczy** można przeglądać (klik albo A / D). Rybka w akwarium coś daje.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

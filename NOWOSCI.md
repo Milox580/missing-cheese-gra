@@ -1,5 +1,13 @@
 # Co nowego w grze
 
+### Build 77 (28 grudnia 2026)
+
+- **Wygląd:** równe piksele, efekty walki z pikseli, koty-pomocnicy jako roboty, ciemniejsza i cieplejsza noc, pociski wrogów w jednym kolorze.
+- **Działko ze złomu:** szczur siedzi we włazie, a moduły i ulepszenia zmieniają jego wygląd.
+- **Peryskop:** zamiast okiennic są kraty, a wachtowy komentuje.
+- **Kocia łapa:** na końcu gra na pamięć, łapy są różne i wiadomo, skąd się wzięły.
+- **Odblokowane rzeczy** można przeglądać (klik albo A / D). Rybka w akwarium coś daje.
+
 ### Build 76 (28 grudnia 2026)
 
 - **Nora na start ma trzy pokoje.** Reszta pojawia się, gdy grasz dalej, więc łatwiej się połapać.
