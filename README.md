@@ -40,16 +40,17 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 74.
+Teraz leży tu build 75.
 
 ## Co nowego
 
-### Build 74 (28 grudnia 2026)
+### Build 75 (28 grudnia 2026)
 
-- **Zbrojownia:** w Warsztacie w Norze podejdź do wieżyczki i wciśnij E. Budowla stoi na cały ekran, a inżynierowie przy niej grzebią.
-- **Moduły:** 14 sztuk do barykady, wieżyczki, kolczatki i latarni. Leżą u elit, bossów i w skrzyniach. Pierwszy masz od razu.
-- **Montaż:** część zjeżdża na haku, lecą iskry, a wieżyczka oddaje próbny strzał.
-- **Przykłady:** żarówka oślepia pierwszego kota w świetle, kolce ranią tych, co biją w barykadę, a gruba lufa bije dużo mocniej, ale wolniej.
-- **Statystyki** zapisują wersję gry i cały zestaw gracza.
+- **Zbrojownia to osobny pokój w Norze.** Stoją tam cztery wielkie budowle. Podejdź, wciśnij E i wybierz część. Pokój otwiera się po 6 postawionych budowlach.
+- **Moduły:** plan znajdujesz na wyprawie, moduł wykuwasz w Warsztacie, montaż trwa chwilę i kosztuje grosze. Są też moduły pod konkretne ulepszenia: Moździerz, Rykoszet, prąd i jad.
+- **Huta:** lawa parzy cały czas, a nie co chwilę, i może wyjść prawie wszędzie. Za każdym razem zalewa inne miejsca.
+- **Peryskop:** nie ma już oddechu. Patrol strzela, a Ty zamykasz okiennice. Jeden pocisk i lusterko do wymiany.
+- **Noc i krypty:** lampy oświetlają postacie z jednej strony, a deszcz, śnieg i mgłę widać w ich świetle.
+- **GRAJ.bat** pokazuje Twoją i najnowszą wersję. Robi też obok skrót „Missing Cheese” z ikoną gry.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

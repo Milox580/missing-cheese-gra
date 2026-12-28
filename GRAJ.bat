@@ -97,6 +97,7 @@ try {
     })
     $f.Controls.AddRange(@($obraz, $plotno))
     $f.Add_FormClosing({ $script:anuluj = $true })
+    try { $f.Icon = [Drawing.Icon]::ExtractAssociatedIcon((Join-Path $folder 'MissingCheese.exe')) } catch {}
     $f.Show()
     # Konsola startuje zminimalizowana i Windows chciał tak samo pokazać to okno, stąd ten podwójny ruch.
     $f.WindowState = 'Minimized'; $f.WindowState = 'Normal'
@@ -135,10 +136,14 @@ try {
         if ($inne.Count -gt 0) { $folder = Join-Path $folder 'MissingCheese'; New-Item -ItemType Directory -Force -Path $folder | Out-Null }
         Pisz "Pierwsze uruchomienie: ściągam całą grę..."; Poczekaj 1
     }
+    $mam = try { (Get-Content -Raw -LiteralPath (Join-Path $folder 'WERSJA.txt') -ErrorAction Stop).Trim() } catch { 'brak' }
+    $script:S.male = "Twoja wersja: $mam"
     Pisz 'Sprawdzam, co nowego...'
     $wer = (Invoke-RestMethod "$api/commits/main" -TimeoutSec 10).sha
     $pliki = @((Invoke-RestMethod "$api/git/trees/${wer}?recursive=1" -TimeoutSec 10).tree | Where-Object { $_.type -eq 'blob' -and $_.path -ne '.gitattributes' })
     if ($pliki.Count -eq 0) { throw 'pusta lista plikow' }
+    $naj = try { "$(Invoke-RestMethod "$raw/$wer/WERSJA.txt" -TimeoutSec 8)".Trim() } catch { '?' }
+    $script:S.male = "Twoja wersja: $mam   ·   Najnowsza: $naj"
     try {   # "co nowego" do okna; bez tego też działa
         $tekst = Invoke-RestMethod "$raw/$wer/NOWOSCI.md" -TimeoutSec 8
         $czesc = ($tekst -split '(?m)^### ')[1]
@@ -169,7 +174,7 @@ try {
                 $jest = $gotowe + (Get-Item -LiteralPath $tmp).Length
                 Postep ($jest / $razem)
                 $predkosc = ($jest - $gotowe) / 1MB / [Math]::Max(0.3, $zegar.Elapsed.TotalSeconds)
-                $script:S.male = "{0:N0} z {1:N0} MB  ·  {2:N1} MB/s" -f ($jest / 1MB), ($razem / 1MB), $predkosc
+                $script:S.male = "Wersja $mam → $naj   ·   {0:N0} z {1:N0} MB  ·  {2:N1} MB/s" -f ($jest / 1MB), ($razem / 1MB), $predkosc
             }
             Poczekaj 0.1
         }
@@ -192,7 +197,7 @@ try {
         Get-ChildItem -LiteralPath $dane -File | Where-Object { $_.Name -match '^gra\d+(\.pck)?$' -and $sa -notcontains $_.Name } | Remove-Item -Force
     }
     if ($nowe.Count -eq 0) { Pisz 'Masz już najnowszą wersję. Włączam grę!' } else { Pisz 'Zaktualizowane! Włączam grę...' }
-    $script:S.krok = 2; $script:S.male = 'Zapisy zostały bez zmian.'
+    $script:S.krok = 2; $script:S.male = "Masz wersję $naj, najnowszą. Zapisy zostały bez zmian."
     Postep 1
     if ($env:AKT_SHOT -and $script:okno) {
         $zdj = New-Object Drawing.Bitmap($script:okno.Width, $script:okno.Height)
@@ -209,6 +214,16 @@ try {
 }
 if ($script:anuluj) { return }
 $exe = Join-Path $folder 'MissingCheese.exe'
+# Plik .bat nie może mieć własnej ikony, więc obok robimy skrót z ikoną gry, który odpala ten sam updater.
+try {
+    $skrot = Join-Path $folder 'Missing Cheese.lnk'
+    if ((Test-Path -LiteralPath $exe) -and -not (Test-Path -LiteralPath $skrot)) {
+        $bat = Join-Path $folder 'GRAJ.bat'
+        if (-not (Test-Path -LiteralPath $bat)) { $bat = $env:AKT_BAT }
+        $l = (New-Object -ComObject WScript.Shell).CreateShortcut($skrot)
+        $l.TargetPath = $bat; $l.WorkingDirectory = $folder; $l.IconLocation = "$exe,0"; $l.WindowStyle = 7; $l.Save()
+    }
+} catch {}
 # Przez explorer.exe: gra nie jest przyczepiona do tego okna, więc jego zamknięcie jej nie wyłączy.
 if (-not $env:AKT_BEZ_GRY -and (Test-Path -LiteralPath $exe)) { Start-Process explorer.exe -ArgumentList ('"{0}"' -f $exe) }
 Poczekaj 2.5

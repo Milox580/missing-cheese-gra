@@ -1,5 +1,14 @@
 # Co nowego w grze
 
+### Build 75 (28 grudnia 2026)
+
+- **Zbrojownia to osobny pokój w Norze.** Stoją tam cztery wielkie budowle. Podejdź, wciśnij E i wybierz część. Pokój otwiera się po 6 postawionych budowlach.
+- **Moduły:** plan znajdujesz na wyprawie, moduł wykuwasz w Warsztacie, montaż trwa chwilę i kosztuje grosze. Są też moduły pod konkretne ulepszenia: Moździerz, Rykoszet, prąd i jad.
+- **Huta:** lawa parzy cały czas, a nie co chwilę, i może wyjść prawie wszędzie. Za każdym razem zalewa inne miejsca.
+- **Peryskop:** nie ma już oddechu. Patrol strzela, a Ty zamykasz okiennice. Jeden pocisk i lusterko do wymiany.
+- **Noc i krypty:** lampy oświetlają postacie z jednej strony, a deszcz, śnieg i mgłę widać w ich świetle.
+- **GRAJ.bat** pokazuje Twoją i najnowszą wersję. Robi też obok skrót „Missing Cheese” z ikoną gry.
+
 ### Build 74 (28 grudnia 2026)
 
 - **Zbrojownia:** w Warsztacie w Norze podejdź do wieżyczki i wciśnij E. Budowla stoi na cały ekran, a inżynierowie przy niej grzebią.
