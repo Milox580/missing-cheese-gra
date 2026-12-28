@@ -40,28 +40,16 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 73.
+Teraz leży tu build 74.
 
 ## Co nowego
 
-### Build 73 (28 grudnia 2026)
+### Build 74 (28 grudnia 2026)
 
-- **Balans broni:** kusza i proca biją dużo mocniej i szybciej, topór trochę słabiej.
-- **Naprawiona czwarta fala Areny:** oblężenie, w którym działają tylko działka, pojawia się dopiero, gdy masz wieżyczkę. Jeden cios nigdy nie zabija od razu.
-- **Duże szare roboty** mają ponad cztery razy więcej życia i idą powoli.
-- **Ścieżki Lordów** grają się inaczej: pod szczury, pod broń i trudna. Nowa: Nietykalny, rośnie, dopóki nie oberwie.
-- **Rozszczepiacz** działa też z toporem: z kota lecą dwa odłamki.
-- **Zupa** szybsza i trudniejsza, a wybór dania wraca do Stołu Rodu.
-- **Skrzynia** otwiera się raz, bez czekania.
-- **Opisy:** osprzęt mówi, co robi i jak go zdobyć, pułapka ile kosztuje, kuźnia po co ogień, a krypta co robić.
-- **Pokoje:** Garderoba daje HP, a Korzeń doświadczenie.
-- **Budowle ruszają się** w Warsztacie, a nieodblokowani Lordowie są czarni.
-- **Koty** w spokojniejszych kolorach.
-- **Zdzisiek** mówi w Norze i na mapie aktów, że jest nowa wersja.
-- **Karty pod działka:** kółka (jadą za Tobą), rój, przeciążenie i smar do luf. Wypadają tylko, gdy masz działko.
-- **Auto-atak** jest włączony od początku. Wyłączysz go klawiszem T.
-- **Kolekcja:** pełny zestaw daje premię i nową kartę.
-- **Worek** trenuje całą drużynę, a szczury komentują Twój strój.
-- **Koniec pogwizdu** przy zamachu kota, a napisy wydarzeń są na dole.
+- **Zbrojownia:** w Warsztacie w Norze podejdź do wieżyczki i wciśnij E. Budowla stoi na cały ekran, a inżynierowie przy niej grzebią.
+- **Moduły:** 14 sztuk do barykady, wieżyczki, kolczatki i latarni. Leżą u elit, bossów i w skrzyniach. Pierwszy masz od razu.
+- **Montaż:** część zjeżdża na haku, lecą iskry, a wieżyczka oddaje próbny strzał.
+- **Przykłady:** żarówka oślepia pierwszego kota w świetle, kolce ranią tych, co biją w barykadę, a gruba lufa bije dużo mocniej, ale wolniej.
+- **Statystyki** zapisują wersję gry i cały zestaw gracza.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

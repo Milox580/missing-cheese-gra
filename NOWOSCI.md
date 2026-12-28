@@ -1,5 +1,13 @@
 # Co nowego w grze
 
+### Build 74 (28 grudnia 2026)
+
+- **Zbrojownia:** w Warsztacie w Norze podejdź do wieżyczki i wciśnij E. Budowla stoi na cały ekran, a inżynierowie przy niej grzebią.
+- **Moduły:** 14 sztuk do barykady, wieżyczki, kolczatki i latarni. Leżą u elit, bossów i w skrzyniach. Pierwszy masz od razu.
+- **Montaż:** część zjeżdża na haku, lecą iskry, a wieżyczka oddaje próbny strzał.
+- **Przykłady:** żarówka oślepia pierwszego kota w świetle, kolce ranią tych, co biją w barykadę, a gruba lufa bije dużo mocniej, ale wolniej.
+- **Statystyki** zapisują wersję gry i cały zestaw gracza.
+
 ### Build 73 (28 grudnia 2026)
 
 - **Balans broni:** kusza i proca biją dużo mocniej i szybciej, topór trochę słabiej.
