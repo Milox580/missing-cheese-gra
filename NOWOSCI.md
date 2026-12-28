@@ -1,5 +1,25 @@
 # Co nowego w grze
 
+### Build 73 (28 grudnia 2026)
+
+- **Balans broni:** kusza i proca biją dużo mocniej i szybciej, topór trochę słabiej.
+- **Naprawiona czwarta fala Areny:** oblężenie, w którym działają tylko działka, pojawia się dopiero, gdy masz wieżyczkę. Jeden cios nigdy nie zabija od razu.
+- **Duże szare roboty** mają ponad cztery razy więcej życia i idą powoli.
+- **Ścieżki Lordów** grają się inaczej: pod szczury, pod broń i trudna. Nowa: Nietykalny, rośnie, dopóki nie oberwie.
+- **Rozszczepiacz** działa też z toporem: z kota lecą dwa odłamki.
+- **Zupa** szybsza i trudniejsza, a wybór dania wraca do Stołu Rodu.
+- **Skrzynia** otwiera się raz, bez czekania.
+- **Opisy:** osprzęt mówi, co robi i jak go zdobyć, pułapka ile kosztuje, kuźnia po co ogień, a krypta co robić.
+- **Pokoje:** Garderoba daje HP, a Korzeń doświadczenie.
+- **Budowle ruszają się** w Warsztacie, a nieodblokowani Lordowie są czarni.
+- **Koty** w spokojniejszych kolorach.
+- **Zdzisiek** mówi w Norze i na mapie aktów, że jest nowa wersja.
+- **Karty pod działka:** kółka (jadą za Tobą), rój, przeciążenie i smar do luf. Wypadają tylko, gdy masz działko.
+- **Auto-atak** jest włączony od początku. Wyłączysz go klawiszem T.
+- **Kolekcja:** pełny zestaw daje premię i nową kartę.
+- **Worek** trenuje całą drużynę, a szczury komentują Twój strój.
+- **Koniec pogwizdu** przy zamachu kota, a napisy wydarzeń są na dole.
+
 ### Build 72 (28 grudnia 2026)
 
 - **Koniec szukania kotów.** Na Wyprawie na ekranie zawsze ktoś jest, a im dalej, tym więcej.
