@@ -40,21 +40,19 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 78.
+Teraz leży tu build 79.
 
 ## Co nowego
 
-### Build 78 (1 stycznia 2027)
+### Build 79 (1 stycznia 2027)
 
-- **Walka jest czytelniejsza:** naraz biega o połowę mniej rodzajów kotów, a nowe wchodzą po kolei. Koty, które wzmacniają resztę, niosą chorągiew. Czerwone jest tylko to, co rani.
-- **Płynność:** w dużym tłumie gra rysuje dużo mniej rzeczy naraz.
-- **Nora żyje:** szczury śpią w różnych pozach, rozmawiają, kłócą się i bawią, a Zdzisiek miewa pomysły. Sprzęt w pokojach można przestawiać.
-- **Ulubiony szczur:** w Drzewie Klanu jest sposób, żeby go uratować. Tanio nie będzie.
-- **Zbrojownia:** nowe rysunki modułów, porządny montaż, a część widać na budowli w walce.
-- **Klub:** jednoręki bandyta 3 na 3 z wajchą. W tabeli rekordów klikniesz wynik i zobaczysz szczegóły.
-- **Dziennik:** lista wszystkiego, co da się odkryć, i samouczki do obejrzenia jeszcze raz.
-- **Menu:** bitwa w tle zmienia się z postępem. Kliknij w nią.
-- **Akty II i III** są trochę dłuższe.
-- **Angielski:** przełącznik w menu głównym i w Ustawieniach. Filmy mają polskiego lektora.
+- **Zbrojownia:** doszły Bunkier, Serownia i Brama. Razem 7 budowli i 36 modułów, a każda wygląda tak samo jak w walce. Moduły dają trochę mniej niż wcześniej, za to każdy widać na budowli.
+- **Nowe rysunki:** barykada, brama i budowle na tratwie.
+- **Dźwięki:** każdy cios, strzał i wybuch ma kilka odmian, więc nie brzmi już jak z maszyny.
+- **Próba dźwięku:** klawisz F8 przełącza zestawy dźwięków, F9 muzykę. To samo jest w pauzie. Powiedzcie, co brzmi lepiej.
+- **Strzałka celu** nie wchodzi już na postać.
+- **Góry** mają wejście raz z lewej, raz z prawej.
+- **Ekran końca** pokazuje, czym biłeś koty.
+- **Pauza** pokazuje klawiaturę, kiedy grasz na klawiaturze, a pada, kiedy grasz na padzie.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

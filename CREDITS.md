@@ -8,7 +8,7 @@ i pomalowane na biało (kolorowane w grze). Autorzy: **Lorc**, **Delapouite**, *
 Użyte pliki: lorc/battle-axe, carl-olsen/crossbow, delapouite/slingshot, lorc/wizard-staff, lorc/thrown-daggers, delapouite/barricade, sbed/turret, sbed/spikes, delapouite/street-light, lorc/castle, lorc/cheese-wedge, lorc/cog, lorc/gems, lorc/scroll-unfurled, lorc/tombstone, lorc/gears, lorc/fire-bomb, lorc/snowflake-1, lorc/poison-bottle, lorc/bleeding-wound, lorc/mushroom, delapouite/toaster, delapouite/horseshoe, lorc/lantern, delapouite/robot-grab, lorc/crystal-shine, lorc/broadsword, lorc/scythe, lorc/anvil, lorc/ram, sbed/shield, sbed/battery-pack, sbed/medical-pack, lorc/radar-dish, lorc/campfire, lorc/crossed-swords, lorc/cannon, lorc/tinker, lorc/robot-golem, delapouite/rat, lorc/cat, lorc/hammer-nails
 
 ## Reszta
-Grafika postaci, światła, dźwięk i muzyka generowane są kodem. Silnik: Godot 4.4 (MIT).
+Dźwięki walki i większość efektów: własna synteza kodem. Silnik: Godot 4.8 (MIT).
 
 ## Grafika postaci
 
@@ -28,3 +28,5 @@ Efekty w folderze `art/efekty/` pochodzą z **pixelfx** (https://github.com/patc
 Część z nich korzysta z kodu Hugo Dupreza / Sprite Fusion (MIT) i Hollow Crown, rehan-remade (MIT).
 - Dźwięki bicza: Superpowers Asset Packs (Pixel-boy, sparklinlabs), CC0.
 - Dźwięki grozy Aktów V i VI (`s_g5_*`): nagrania CC0 z opengameart.org (rubberduck, Darsycho, pauliuw, IgnasD, fvcalderan) w obróbce własnej i własna synteza (tools/dzwieki_groza5.py).
+- Próbne zestawy dźwięków (`s_k_*`): nagrania CC0 z opengameart.org. Autorzy: AntumDeluge, IgnasD, Kenney, Kerzoven, Ogrebane, StarNinjas, Thimras, TinyWorlds, artisticdude, qubodup, rubberduck.
+- Próbna muzyka (`x_*`): **The Cynic Project** (cynicmusic, cynicmusic.com): Town Theme RPG, Battle Theme A, Battle Theme B, Crystal Cave, Mysterious Ambience, Awake!, Sinister Boss Appears!; **Juhani Junkala** (SubspaceAudio): Epic Boss Battle. Wszystko CC0, opengameart.org, utwory z lat 2013-2018.

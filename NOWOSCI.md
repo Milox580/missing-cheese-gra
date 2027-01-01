@@ -1,5 +1,16 @@
 # Co nowego w grze
 
+### Build 79 (1 stycznia 2027)
+
+- **Zbrojownia:** doszły Bunkier, Serownia i Brama. Razem 7 budowli i 36 modułów, a każda wygląda tak samo jak w walce. Moduły dają trochę mniej niż wcześniej, za to każdy widać na budowli.
+- **Nowe rysunki:** barykada, brama i budowle na tratwie.
+- **Dźwięki:** każdy cios, strzał i wybuch ma kilka odmian, więc nie brzmi już jak z maszyny.
+- **Próba dźwięku:** klawisz F8 przełącza zestawy dźwięków, F9 muzykę. To samo jest w pauzie. Powiedzcie, co brzmi lepiej.
+- **Strzałka celu** nie wchodzi już na postać.
+- **Góry** mają wejście raz z lewej, raz z prawej.
+- **Ekran końca** pokazuje, czym biłeś koty.
+- **Pauza** pokazuje klawiaturę, kiedy grasz na klawiaturze, a pada, kiedy grasz na padzie.
+
 ### Build 78 (1 stycznia 2027)
 
 - **Walka jest czytelniejsza:** naraz biega o połowę mniej rodzajów kotów, a nowe wchodzą po kolei. Koty, które wzmacniają resztę, niosą chorągiew. Czerwone jest tylko to, co rani.
