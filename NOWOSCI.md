@@ -1,5 +1,16 @@
 # Co nowego w grze
 
+### Build 87 (1 stycznia 2027)
+
+Dużo nowego po drugiej stronie, czyli w Aktach V i VI.
+
+- **Oceny.** Po każdej misji dostajesz literę od C do S. Za S czeka wyjątkowy mebel do Nory, a za komplet strój. Litery widać na mapie aktów i można wracać po lepsze.
+- **Karty w wielkich bitwach.** Po odpartej fali wybierasz jedną z trzech. Zostaje do końca bitwy, nawet gdy padniesz. We dwóch wybieracie na zmianę.
+- **Dachy.** Zjazdy po linach, strome dachy, na których łapy jadą same, i nowy punkt kontrolny. Skacz z samej krawędzi, a seria idealnych skoków doda Ci pędu.
+- **Oblężenie.** Szczury z Twojej Nory bronią domu. Gdy któryś padnie, masz kilkanaście sekund, żeby go uratować. Potem jest za późno.
+- **Gra we dwóch.** Pad gracza 2 rusza już tylko jego postacią.
+- Poprawki: bitwa w Mieście się nie zacina, a w wielkich bitwach nie wpada boss z innego aktu i nie kończy ich za wcześnie.
+
 ### Build 86 (1 stycznia 2027)
 
 - Na statek piratów da się zawsze wejść. Statek sam ustawia się pod drabiną.
