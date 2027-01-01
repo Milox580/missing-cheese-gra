@@ -1,5 +1,19 @@
 # Co nowego w grze
 
+### Build 88 (2 stycznia 2027)
+
+- **Nowy interfejs.** Portret, pasek życia, szyld z celem i mapa są z drewna i mosiądzu. Przy liczbie szczurów wreszcie widać szczura.
+- **Tryb Płynnie.** Masz słabszy komputer? Wciśnij F10 albo włącz go w Ustawieniach. Gra sama go zaproponuje, gdy długo zwalnia.
+- **Ser na przynętę.** F (na padzie krzyżak w dół) rzuca kawałek sera. Koty zapominają o Tobie i biją się o niego.
+- **Ryzyko.** Zakład przed walką z bossem: bez uniku albo na czas, do wygrania relikt. Są też karty na kredyt: bardzo mocne, ale po 3 minutach zjadają jedną z Twoich.
+- **Nie stój w miejscu.** Od czwartej minuty co jakiś czas nalot, podłoga z ognia albo wielki ser do zaniesienia.
+- **Po śmierci** gazeta mówi, co działa na tego, kto Cię dorwał, i do czego zabrakło najmniej. Trzeci awans zawsze daje epicką kartę.
+- **Druga strona.** Dachy mają medale za czas i ducha Twojej najlepszej ucieczki. W Mieście można doprawić straży zupę i poluzować lampę. W wielkich bitwach są karty z dużym plusem i jasnym minusem.
+- **Spływ.** Więcej działek i dwa nowe kadłuby. Szczury pomagają, ale robotę robią działa.
+- **We dwóch.** Traficie tego samego kota naraz, a dostanie wspólny cios. Na koniec każdy dostaje przydomek.
+- **Dźwięki.** Krótsze wybuchy, nowy sztylet i ciężki cios topora.
+- F9 włącza kamerę do filmików, a w Ustawieniach są znaki przy kolorach dla daltonistów.
+
 ### Build 87 (1 stycznia 2027)
 
 Dużo nowego po drugiej stronie, czyli w Aktach V i VI.

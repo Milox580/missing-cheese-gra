@@ -31,9 +31,11 @@ Część z nich korzysta z kodu Hugo Dupreza / Sprite Fusion (MIT) i Hollow Crow
 - Muzyka (`x_*`): **The Cynic Project** (cynicmusic, cynicmusic.com): Town Theme RPG, Battle Theme A, Battle Theme B, Crystal Cave, Mysterious Ambience, Awake!, Sinister Boss Appears!; **Juhani Junkala** (SubspaceAudio): Epic Boss Battle. Wszystko CC0, opengameart.org, utwory z lat 2013-2018.
 - Muzyka (`h_*`): **HydroGene**, „High Quality 16 bit RPG Music”, hydrogene.itch.io/high-quality-16-bit-music (wolno używać dowolnie, podpis nieobowiązkowy)
 - Dźwięki (`s_r_*`, `amb_potok`, `amb_swierszcze`): paczka 800 dźwięków CC0 z OpenGameArt i Kenney (Kenney, rubberduck, artisticdude, OwlishMedia, qubodup, Independent.nu, Ogrebane, NenadSimic, Pixel-boy, Vehicle, TinyWorlds, remaxim) oraz „Lo-Fi Lo-Fantasy SFX Pack” (GNOMO)
+- Runda 2: świst sztyletu (Micro Pack - Organic Wooshes), pomruk wielkiego kota i ciężki cios (rubberduck: 80 CC0 creature SFX, 75 CC0 breaking/falling/hit SFX, 100 CC0 wood/metal SFX), wszystko CC0.
 
 ## Build 81
 - Dźwięki broni, klubu i jednorękiego bandyty (`music/s_r_w_*`, `music/s_r_b_*`, `music/s_n_klub.ogg`): wygenerowane w ElevenLabs Sound Effects (płatny plan autora).
 - Animacje bossów (`art/boss`), klub, bar, zespół, karciarze i automat (`art/kino/nn_*`, `art/nora/klub.png`): PixelLab (płatny plan autora), na podstawie rysunków z gry.
 
 - Śmierci i trafienia kotów (`s_r_smierc_*`, `s_r_hit_*`, `s_r_kill_*`, od builda 85): złożone z 24 nagrań z tej samej paczki CC0 (impact, punch, slime, mud, splat), obróbka własna (`narzedzia_claude/dzwieki/spojne.py`).
+- Cięcie mieczem (`s_r_dagger_*`) i woda w kanale (`amb_potok`), od builda 88: wygenerowane w ElevenLabs Sound Effects (płatny plan autora), obróbka własna.

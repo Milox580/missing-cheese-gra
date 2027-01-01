@@ -40,19 +40,22 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 87.
+Teraz leży tu build 88.
 
 ## Co nowego
 
-### Build 87 (1 stycznia 2027)
+### Build 88 (2 stycznia 2027)
 
-Dużo nowego po drugiej stronie, czyli w Aktach V i VI.
-
-- **Oceny.** Po każdej misji dostajesz literę od C do S. Za S czeka wyjątkowy mebel do Nory, a za komplet strój. Litery widać na mapie aktów i można wracać po lepsze.
-- **Karty w wielkich bitwach.** Po odpartej fali wybierasz jedną z trzech. Zostaje do końca bitwy, nawet gdy padniesz. We dwóch wybieracie na zmianę.
-- **Dachy.** Zjazdy po linach, strome dachy, na których łapy jadą same, i nowy punkt kontrolny. Skacz z samej krawędzi, a seria idealnych skoków doda Ci pędu.
-- **Oblężenie.** Szczury z Twojej Nory bronią domu. Gdy któryś padnie, masz kilkanaście sekund, żeby go uratować. Potem jest za późno.
-- **Gra we dwóch.** Pad gracza 2 rusza już tylko jego postacią.
-- Poprawki: bitwa w Mieście się nie zacina, a w wielkich bitwach nie wpada boss z innego aktu i nie kończy ich za wcześnie.
+- **Nowy interfejs.** Portret, pasek życia, szyld z celem i mapa są z drewna i mosiądzu. Przy liczbie szczurów wreszcie widać szczura.
+- **Tryb Płynnie.** Masz słabszy komputer? Wciśnij F10 albo włącz go w Ustawieniach. Gra sama go zaproponuje, gdy długo zwalnia.
+- **Ser na przynętę.** F (na padzie krzyżak w dół) rzuca kawałek sera. Koty zapominają o Tobie i biją się o niego.
+- **Ryzyko.** Zakład przed walką z bossem: bez uniku albo na czas, do wygrania relikt. Są też karty na kredyt: bardzo mocne, ale po 3 minutach zjadają jedną z Twoich.
+- **Nie stój w miejscu.** Od czwartej minuty co jakiś czas nalot, podłoga z ognia albo wielki ser do zaniesienia.
+- **Po śmierci** gazeta mówi, co działa na tego, kto Cię dorwał, i do czego zabrakło najmniej. Trzeci awans zawsze daje epicką kartę.
+- **Druga strona.** Dachy mają medale za czas i ducha Twojej najlepszej ucieczki. W Mieście można doprawić straży zupę i poluzować lampę. W wielkich bitwach są karty z dużym plusem i jasnym minusem.
+- **Spływ.** Więcej działek i dwa nowe kadłuby. Szczury pomagają, ale robotę robią działa.
+- **We dwóch.** Traficie tego samego kota naraz, a dostanie wspólny cios. Na koniec każdy dostaje przydomek.
+- **Dźwięki.** Krótsze wybuchy, nowy sztylet i ciężki cios topora.
+- F9 włącza kamerę do filmików, a w Ustawieniach są znaki przy kolorach dla daltonistów.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
