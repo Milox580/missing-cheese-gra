@@ -28,5 +28,6 @@ Efekty w folderze `art/efekty/` pochodzą z **pixelfx** (https://github.com/patc
 Część z nich korzysta z kodu Hugo Dupreza / Sprite Fusion (MIT) i Hollow Crown, rehan-remade (MIT).
 - Dźwięki bicza: Superpowers Asset Packs (Pixel-boy, sparklinlabs), CC0.
 - Dźwięki grozy Aktów V i VI (`s_g5_*`): nagrania CC0 z opengameart.org (rubberduck, Darsycho, pauliuw, IgnasD, fvcalderan) w obróbce własnej i własna synteza (tools/dzwieki_groza5.py).
-- Próbne zestawy dźwięków (`s_k_*`): nagrania CC0 z opengameart.org. Autorzy: AntumDeluge, IgnasD, Kenney, Kerzoven, Ogrebane, StarNinjas, Thimras, TinyWorlds, artisticdude, qubodup, rubberduck.
-- Próbna muzyka (`x_*`): **The Cynic Project** (cynicmusic, cynicmusic.com): Town Theme RPG, Battle Theme A, Battle Theme B, Crystal Cave, Mysterious Ambience, Awake!, Sinister Boss Appears!; **Juhani Junkala** (SubspaceAudio): Epic Boss Battle. Wszystko CC0, opengameart.org, utwory z lat 2013-2018.
+- Muzyka (`x_*`): **The Cynic Project** (cynicmusic, cynicmusic.com): Town Theme RPG, Battle Theme A, Battle Theme B, Crystal Cave, Mysterious Ambience, Awake!, Sinister Boss Appears!; **Juhani Junkala** (SubspaceAudio): Epic Boss Battle. Wszystko CC0, opengameart.org, utwory z lat 2013-2018.
+- Muzyka (`h_*`): **HydroGene**, „High Quality 16 bit RPG Music”, hydrogene.itch.io/high-quality-16-bit-music (wolno używać dowolnie, podpis nieobowiązkowy)
+- Dźwięki (`s_r_*`, `amb_potok`, `amb_swierszcze`): paczka 800 dźwięków CC0 z OpenGameArt i Kenney (Kenney, rubberduck, artisticdude, OwlishMedia, qubodup, Independent.nu, Ogrebane, NenadSimic, Pixel-boy, Vehicle, TinyWorlds, remaxim) oraz „Lo-Fi Lo-Fantasy SFX Pack” (GNOMO)
