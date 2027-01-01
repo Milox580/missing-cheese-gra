@@ -1,5 +1,18 @@
 # Co nowego w grze
 
+### Build 78 (1 stycznia 2027)
+
+- **Walka jest czytelniejsza:** naraz biega o połowę mniej rodzajów kotów, a nowe wchodzą po kolei. Koty, które wzmacniają resztę, niosą chorągiew. Czerwone jest tylko to, co rani.
+- **Płynność:** w dużym tłumie gra rysuje dużo mniej rzeczy naraz.
+- **Nora żyje:** szczury śpią w różnych pozach, rozmawiają, kłócą się i bawią, a Zdzisiek miewa pomysły. Sprzęt w pokojach można przestawiać.
+- **Ulubiony szczur:** w Drzewie Klanu jest sposób, żeby go uratować. Tanio nie będzie.
+- **Zbrojownia:** nowe rysunki modułów, porządny montaż, a część widać na budowli w walce.
+- **Klub:** jednoręki bandyta 3 na 3 z wajchą. W tabeli rekordów klikniesz wynik i zobaczysz szczegóły.
+- **Dziennik:** lista wszystkiego, co da się odkryć, i samouczki do obejrzenia jeszcze raz.
+- **Menu:** bitwa w tle zmienia się z postępem. Kliknij w nią.
+- **Akty II i III** są trochę dłuższe.
+- **Angielski:** przełącznik w menu głównym i w Ustawieniach. Filmy mają polskiego lektora.
+
 ### Build 77 (28 grudnia 2026)
 
 - **Wygląd:** równe piksele, efekty walki z pikseli, koty-pomocnicy jako roboty, ciemniejsza i cieplejsza noc, pociski wrogów w jednym kolorze.
