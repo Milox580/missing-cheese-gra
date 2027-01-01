@@ -1,5 +1,16 @@
 # Co nowego w grze
 
+### Build 80 (1 stycznia 2027)
+
+- **Bestiariusz:** gruba księga o kotach. Stoi na pulpicie w Koszarach, jest też w menu. Pokonuj koty, odkrywaj wpisy i odbieraj nagrody.
+- **Koty:** są lekkie i ciężkie, mają słabe punkty, odporności i tarcze. Każdy rodzaj ginie po swojemu.
+- **Woda na mapach:** rzeczki, stawy, mostki, odbicia, a nocą świetliki. Woda wszystkich spowalnia. W mieście robotów płynie kanał, a w Akcie III lawa, która parzy.
+- **Muzyka:** 28 nowych utworów.
+- **Dźwięki:** około 180 prawdziwych nagrań, a każdy dźwięk ma kilka odmian. Klawisz F8 wraca do starych. Napiszcie, które lepsze.
+- **Zbrojownia:** teraz to jeden duży pokój, a budowle wyglądają tak samo jak w walce.
+- **Osiągnięcia:** nagrody odbierasz sam, w swoim tempie.
+- **Poprawki:** menu, skórki, tablica, chowanie mebli, wybór przedmiotów w Norze i sporo drobiazgów.
+
 ### Build 79 (1 stycznia 2027)
 
 - **Zbrojownia:** doszły Bunkier, Serownia i Brama. Razem 7 budowli i 36 modułów, a każda wygląda tak samo jak w walce. Moduły dają trochę mniej niż wcześniej, za to każdy widać na budowli.

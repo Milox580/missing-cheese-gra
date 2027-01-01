@@ -40,19 +40,19 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 79.
+Teraz leży tu build 80.
 
 ## Co nowego
 
-### Build 79 (1 stycznia 2027)
+### Build 80 (1 stycznia 2027)
 
-- **Zbrojownia:** doszły Bunkier, Serownia i Brama. Razem 7 budowli i 36 modułów, a każda wygląda tak samo jak w walce. Moduły dają trochę mniej niż wcześniej, za to każdy widać na budowli.
-- **Nowe rysunki:** barykada, brama i budowle na tratwie.
-- **Dźwięki:** każdy cios, strzał i wybuch ma kilka odmian, więc nie brzmi już jak z maszyny.
-- **Próba dźwięku:** klawisz F8 przełącza zestawy dźwięków, F9 muzykę. To samo jest w pauzie. Powiedzcie, co brzmi lepiej.
-- **Strzałka celu** nie wchodzi już na postać.
-- **Góry** mają wejście raz z lewej, raz z prawej.
-- **Ekran końca** pokazuje, czym biłeś koty.
-- **Pauza** pokazuje klawiaturę, kiedy grasz na klawiaturze, a pada, kiedy grasz na padzie.
+- **Bestiariusz:** gruba księga o kotach. Stoi na pulpicie w Koszarach, jest też w menu. Pokonuj koty, odkrywaj wpisy i odbieraj nagrody.
+- **Koty:** są lekkie i ciężkie, mają słabe punkty, odporności i tarcze. Każdy rodzaj ginie po swojemu.
+- **Woda na mapach:** rzeczki, stawy, mostki, odbicia, a nocą świetliki. Woda wszystkich spowalnia. W mieście robotów płynie kanał, a w Akcie III lawa, która parzy.
+- **Muzyka:** 28 nowych utworów.
+- **Dźwięki:** około 180 prawdziwych nagrań, a każdy dźwięk ma kilka odmian. Klawisz F8 wraca do starych. Napiszcie, które lepsze.
+- **Zbrojownia:** teraz to jeden duży pokój, a budowle wyglądają tak samo jak w walce.
+- **Osiągnięcia:** nagrody odbierasz sam, w swoim tempie.
+- **Poprawki:** menu, skórki, tablica, chowanie mebli, wybór przedmiotów w Norze i sporo drobiazgów.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
