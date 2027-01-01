@@ -1,5 +1,15 @@
 # Co nowego w grze
 
+### Build 81 (1 stycznia 2027)
+
+- **Bossowie:** nowe animacje chodu, ataku, złości i upadku. Walka trwa prawie minutę. Kto stoi im na łapach, dostaje z liścia. Bossowie na rzece atakują częściej i robią falę przez pokład.
+- **Czytelność:** widać Cię w tłumie i w nocy. Duże szczury są wyraźnie mniejsze. Ikonki budowli pokazują to, co naprawdę stanie.
+- **Klub:** scena z zespołem, bar z plotkami, karciarze przy stole. Jednoręki bandyta jest na cały ekran, z prawdziwymi bębnami i wajchą.
+- **Gra we dwóch:** gracz 2 wybiera wygląd i broń w osobnym okienku. Można grać na dwóch padach. Przyciski są takie same jak w pojedynkę, a postać może strzelać sama.
+- **Dźwięki:** nowe dla kuszy, procy, rzutek, sztyletów, kostura, bicza i klubu. Muzyka jest wszędzie tak samo głośna.
+- **Równowaga:** broń w ręku bije mocniej, a szczury trochę słabiej. Każdy Lord nosi jedną broń.
+- **Poprawki:** po skałach się ślizgasz, zamiast stawać, a doniczki nie maleją po zasadzeniu.
+
 ### Build 80 (1 stycznia 2027)
 
 - **Bestiariusz:** gruba księga o kotach. Stoi na pulpicie w Koszarach, jest też w menu. Pokonuj koty, odkrywaj wpisy i odbieraj nagrody.

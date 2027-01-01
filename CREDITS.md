@@ -31,3 +31,7 @@ Część z nich korzysta z kodu Hugo Dupreza / Sprite Fusion (MIT) i Hollow Crow
 - Muzyka (`x_*`): **The Cynic Project** (cynicmusic, cynicmusic.com): Town Theme RPG, Battle Theme A, Battle Theme B, Crystal Cave, Mysterious Ambience, Awake!, Sinister Boss Appears!; **Juhani Junkala** (SubspaceAudio): Epic Boss Battle. Wszystko CC0, opengameart.org, utwory z lat 2013-2018.
 - Muzyka (`h_*`): **HydroGene**, „High Quality 16 bit RPG Music”, hydrogene.itch.io/high-quality-16-bit-music (wolno używać dowolnie, podpis nieobowiązkowy)
 - Dźwięki (`s_r_*`, `amb_potok`, `amb_swierszcze`): paczka 800 dźwięków CC0 z OpenGameArt i Kenney (Kenney, rubberduck, artisticdude, OwlishMedia, qubodup, Independent.nu, Ogrebane, NenadSimic, Pixel-boy, Vehicle, TinyWorlds, remaxim) oraz „Lo-Fi Lo-Fantasy SFX Pack” (GNOMO)
+
+## Build 81
+- Dźwięki broni, klubu i jednorękiego bandyty (`music/s_r_w_*`, `music/s_r_b_*`, `music/s_n_klub.ogg`): wygenerowane w ElevenLabs Sound Effects (płatny plan autora).
+- Animacje bossów (`art/boss`), klub, bar, zespół, karciarze i automat (`art/kino/nn_*`, `art/nora/klub.png`): PixelLab (płatny plan autora), na podstawie rysunków z gry.

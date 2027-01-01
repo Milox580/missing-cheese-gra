@@ -40,19 +40,18 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 80.
+Teraz leży tu build 81.
 
 ## Co nowego
 
-### Build 80 (1 stycznia 2027)
+### Build 81 (1 stycznia 2027)
 
-- **Bestiariusz:** gruba księga o kotach. Stoi na pulpicie w Koszarach, jest też w menu. Pokonuj koty, odkrywaj wpisy i odbieraj nagrody.
-- **Koty:** są lekkie i ciężkie, mają słabe punkty, odporności i tarcze. Każdy rodzaj ginie po swojemu.
-- **Woda na mapach:** rzeczki, stawy, mostki, odbicia, a nocą świetliki. Woda wszystkich spowalnia. W mieście robotów płynie kanał, a w Akcie III lawa, która parzy.
-- **Muzyka:** 28 nowych utworów.
-- **Dźwięki:** około 180 prawdziwych nagrań, a każdy dźwięk ma kilka odmian. Klawisz F8 wraca do starych. Napiszcie, które lepsze.
-- **Zbrojownia:** teraz to jeden duży pokój, a budowle wyglądają tak samo jak w walce.
-- **Osiągnięcia:** nagrody odbierasz sam, w swoim tempie.
-- **Poprawki:** menu, skórki, tablica, chowanie mebli, wybór przedmiotów w Norze i sporo drobiazgów.
+- **Bossowie:** nowe animacje chodu, ataku, złości i upadku. Walka trwa prawie minutę. Kto stoi im na łapach, dostaje z liścia. Bossowie na rzece atakują częściej i robią falę przez pokład.
+- **Czytelność:** widać Cię w tłumie i w nocy. Duże szczury są wyraźnie mniejsze. Ikonki budowli pokazują to, co naprawdę stanie.
+- **Klub:** scena z zespołem, bar z plotkami, karciarze przy stole. Jednoręki bandyta jest na cały ekran, z prawdziwymi bębnami i wajchą.
+- **Gra we dwóch:** gracz 2 wybiera wygląd i broń w osobnym okienku. Można grać na dwóch padach. Przyciski są takie same jak w pojedynkę, a postać może strzelać sama.
+- **Dźwięki:** nowe dla kuszy, procy, rzutek, sztyletów, kostura, bicza i klubu. Muzyka jest wszędzie tak samo głośna.
+- **Równowaga:** broń w ręku bije mocniej, a szczury trochę słabiej. Każdy Lord nosi jedną broń.
+- **Poprawki:** po skałach się ślizgasz, zamiast stawać, a doniczki nie maleją po zasadzeniu.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
