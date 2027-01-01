@@ -1,5 +1,12 @@
 # Co nowego w grze
 
+### Build 82 (1 stycznia 2027)
+
+- **Nora:** tło i sprzęt mają piksele tej samej wielkości, więc nic nie odstaje. Nowe łóżka, szafa, kocioł, stojak na broń, warsztat i tablica z medalami.
+- **Tratwa:** pokład jest teraz rysowany, a na wysepkach kupisz trzy poziomy kadłuba. Najpierw burty, potem działa, które strzelają same, na końcu szczurzy łeb, który gryzie koty przed dziobem. Każdy poziom wymaga większego pokładu.
+- **Budowanie tratwy:** deski są tańsze i w rejsie dołożysz ich więcej.
+- **Początek Wyprawy:** jeśli nie masz żadnego szczura, w pierwszej minucie ktoś do Ciebie dołączy.
+
 ### Build 81 (1 stycznia 2027)
 
 - **Bossowie:** nowe animacje chodu, ataku, złości i upadku. Walka trwa prawie minutę. Kto stoi im na łapach, dostaje z liścia. Bossowie na rzece atakują częściej i robią falę przez pokład.

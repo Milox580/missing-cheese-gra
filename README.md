@@ -40,18 +40,15 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 81.
+Teraz leży tu build 82.
 
 ## Co nowego
 
-### Build 81 (1 stycznia 2027)
+### Build 82 (1 stycznia 2027)
 
-- **Bossowie:** nowe animacje chodu, ataku, złości i upadku. Walka trwa prawie minutę. Kto stoi im na łapach, dostaje z liścia. Bossowie na rzece atakują częściej i robią falę przez pokład.
-- **Czytelność:** widać Cię w tłumie i w nocy. Duże szczury są wyraźnie mniejsze. Ikonki budowli pokazują to, co naprawdę stanie.
-- **Klub:** scena z zespołem, bar z plotkami, karciarze przy stole. Jednoręki bandyta jest na cały ekran, z prawdziwymi bębnami i wajchą.
-- **Gra we dwóch:** gracz 2 wybiera wygląd i broń w osobnym okienku. Można grać na dwóch padach. Przyciski są takie same jak w pojedynkę, a postać może strzelać sama.
-- **Dźwięki:** nowe dla kuszy, procy, rzutek, sztyletów, kostura, bicza i klubu. Muzyka jest wszędzie tak samo głośna.
-- **Równowaga:** broń w ręku bije mocniej, a szczury trochę słabiej. Każdy Lord nosi jedną broń.
-- **Poprawki:** po skałach się ślizgasz, zamiast stawać, a doniczki nie maleją po zasadzeniu.
+- **Nora:** tło i sprzęt mają piksele tej samej wielkości, więc nic nie odstaje. Nowe łóżka, szafa, kocioł, stojak na broń, warsztat i tablica z medalami.
+- **Tratwa:** pokład jest teraz rysowany, a na wysepkach kupisz trzy poziomy kadłuba. Najpierw burty, potem działa, które strzelają same, na końcu szczurzy łeb, który gryzie koty przed dziobem. Każdy poziom wymaga większego pokładu.
+- **Budowanie tratwy:** deski są tańsze i w rejsie dołożysz ich więcej.
+- **Początek Wyprawy:** jeśli nie masz żadnego szczura, w pierwszej minucie ktoś do Ciebie dołączy.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
