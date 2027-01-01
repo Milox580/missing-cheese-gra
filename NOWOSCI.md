@@ -1,5 +1,15 @@
 # Co nowego w grze
 
+### Build 85 (1 stycznia 2027)
+
+- **Nowe dźwięki śmierci i trafień.** Krótkie i mięsiste, inne dla małych, średnich i dużych kotów. Roboty brzmią metalowo. Gdy pada cały tłum, słychać jedno mocne uderzenie zamiast bałaganu.
+- **Dźwięki pasują do siebie.** Bronie, wybuchy i tarcze brzmią, jakby działo się to w jednym miejscu. Koty miauczą tylko wtedy, gdy są naprawdę wielkie.
+- **Muzyka na swoim miejscu.** W aktach najpierw spokojny rytm, potem coraz więcej energii. W Norze gra tylko spokojna muzyka i nic się na nią nie nakłada.
+- **Nora ostrzejsza i równa.** Wszystkie pokoje i rzeczy mają piksele jednej wielkości.
+- **Rozmowy w Norze** to teraz małe dymki nad szczurami, a nie okno na pół ekranu.
+- **Jednoręki bandyta** sypie iskrami, serem i konfetti. Im większa wygrana, tym większe szaleństwo.
+- Poprawka: w Koszarach śpisz w łóżku, a nie obok tablicy.
+
 ### Build 84 (1 stycznia 2027)
 
 - **Rozkaz dla klanu.** Prawy przycisk myszy, V albo wciśnięta prawa gałka: szczury biegną tam, gdzie wskażesz, i walczą tam 6 sekund. Kliknij przy sobie, a wrócą od razu. Gracz 2 też może wydać rozkaz.

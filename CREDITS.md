@@ -35,3 +35,5 @@ Część z nich korzysta z kodu Hugo Dupreza / Sprite Fusion (MIT) i Hollow Crow
 ## Build 81
 - Dźwięki broni, klubu i jednorękiego bandyty (`music/s_r_w_*`, `music/s_r_b_*`, `music/s_n_klub.ogg`): wygenerowane w ElevenLabs Sound Effects (płatny plan autora).
 - Animacje bossów (`art/boss`), klub, bar, zespół, karciarze i automat (`art/kino/nn_*`, `art/nora/klub.png`): PixelLab (płatny plan autora), na podstawie rysunków z gry.
+
+- Śmierci i trafienia kotów (`s_r_smierc_*`, `s_r_hit_*`, `s_r_kill_*`, od builda 85): złożone z 24 nagrań z tej samej paczki CC0 (impact, punch, slime, mud, splat), obróbka własna (`narzedzia_claude/dzwieki/spojne.py`).
