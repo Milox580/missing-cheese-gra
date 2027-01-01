@@ -40,15 +40,13 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 82.
+Teraz leży tu build 83.
 
 ## Co nowego
 
-### Build 82 (1 stycznia 2027)
+### Build 83 (1 stycznia 2027)
 
-- **Nora:** tło i sprzęt mają piksele tej samej wielkości, więc nic nie odstaje. Nowe łóżka, szafa, kocioł, stojak na broń, warsztat i tablica z medalami.
-- **Tratwa:** pokład jest teraz rysowany, a na wysepkach kupisz trzy poziomy kadłuba. Najpierw burty, potem działa, które strzelają same, na końcu szczurzy łeb, który gryzie koty przed dziobem. Każdy poziom wymaga większego pokładu.
-- **Budowanie tratwy:** deski są tańsze i w rejsie dołożysz ich więcej.
-- **Początek Wyprawy:** jeśli nie masz żadnego szczura, w pierwszej minucie ktoś do Ciebie dołączy.
+- **Poprawka dźwięku:** kusza, proca, rzutki, kostur i bicz znowu słychać. W buildach 81 i 82 strzelały po cichu.
+- Przewracanie kartek i mapa mają swój dźwięk.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

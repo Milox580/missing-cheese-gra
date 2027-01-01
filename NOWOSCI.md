@@ -1,5 +1,10 @@
 # Co nowego w grze
 
+### Build 83 (1 stycznia 2027)
+
+- **Poprawka dźwięku:** kusza, proca, rzutki, kostur i bicz znowu słychać. W buildach 81 i 82 strzelały po cichu.
+- Przewracanie kartek i mapa mają swój dźwięk.
+
 ### Build 82 (1 stycznia 2027)
 
 - **Nora:** tło i sprzęt mają piksele tej samej wielkości, więc nic nie odstaje. Nowe łóżka, szafa, kocioł, stojak na broń, warsztat i tablica z medalami.
