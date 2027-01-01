@@ -5,7 +5,7 @@
 - **Rozkaz dla klanu.** Prawy przycisk myszy, V albo wciśnięta prawa gałka: szczury biegną tam, gdzie wskażesz, i walczą tam 6 sekund. Kliknij przy sobie, a wrócą od razu. Gracz 2 też może wydać rozkaz.
 - **Szybszy początek.** Pierwsza minuta jest łagodniejsza. Po 2 minutach przychodzi wielki kot ze skrzynią, a w niej jest to, czego brakuje do ewolucji broni.
 - **Trudniej po ewolucji.** Koty są twardsze i jest ich więcej. Wir Śmierci nie robi już z Ciebie nieśmiertelnego.
-- **Płynniej.** Trawa kosztuje procesor kilka razy mniej.
+- **Płynniej.** Rysowanie trawy zajmuje procesorowi mniej więcej połowę tego, co wcześniej.
 - **Porządki w dźwięku.** Stare dźwięki i muzyka zniknęły, a gra waży o 22 MB mniej. Filmy i noc krwi grają właściwe utwory.
 
 ### Build 83 (1 stycznia 2027)
