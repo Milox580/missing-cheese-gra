@@ -1,5 +1,15 @@
 # Co nowego w grze
 
+### Build 86 (1 stycznia 2027)
+
+- Na statek piratów da się zawsze wejść. Statek sam ustawia się pod drabiną.
+- Kocia potańcówka gra z głośnika. Im bliżej, tym głośniej.
+- „Hej, po Ser!” i szanty grają tylko w Spływie. W innych miejscach ich nie usłyszysz.
+- Muzyka leci w pętli i nie zmienia się co chwilę. Po bossie wraca w miejscu, w którym przerwała.
+- Wybuchy, działka i ataki szczurów są ciszej. Twoją broń słychać wyraźnie, ale nie zagłusza reszty.
+- Nora: szczury są tak ostre jak w walce, Zero siedzi na skrzyni, a w Urządzaj jest przycisk Reset.
+- Odpowiedzi w rozmowach podświetlają się na całej wysokości.
+
 ### Build 85 (1 stycznia 2027)
 
 - **Nowe dźwięki śmierci i trafień.** Krótkie i mięsiste, inne dla małych, średnich i dużych kotów. Roboty brzmią metalowo. Gdy pada cały tłum, słychać jedno mocne uderzenie zamiast bałaganu.
