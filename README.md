@@ -1,5 +1,10 @@
 # The Legend of the Missing Cheese
 
+Koty ukradły ser. Jesteś szczurem w koronie: zbierasz klan, stawiasz działka i idziesz go odbić. Solo albo we dwóch na jednym komputerze, po polsku i po angielsku.
+
+<p align="center"><img src="obrazki/miasto.jpg" alt="Walka w mieście kotów" width="49%"> <img src="obrazki/las_we_dwoch.jpg" alt="We dwóch w Czarnym Lesie" width="49%"></p>
+<p align="center"><img src="obrazki/tratwa.jpg" alt="Spływ tratwą" width="49%"> <img src="obrazki/klub.jpg" alt="Klub w Norze" width="49%"></p>
+
 <p align="center"><a href="https://github.com/Milox580/missing-cheese-gra/archive/refs/heads/start.zip"><img src="pobierz.png" alt="POBIERZ GRĘ (GRAJ.bat, Windows)" width="100%"></a></p>
 
 ## Pierwszy raz
