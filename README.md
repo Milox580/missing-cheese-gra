@@ -40,21 +40,15 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 90.
+Teraz leży tu build 91.
 
 ## Co nowego
 
-### Build 90 (2 stycznia 2027)
+### Build 91 (2 stycznia 2027)
 
-- **Nowe rysunki.** Koty, klan, czterej Lordowie z 18 strojami, wóz Barona, przemiany, RATMACHINE, bossowie na rzece i prawie wszystkie meble. Jeden styl i pełna animacja.
-- **Wyzwania.** Do wygranego aktu możesz wrócić po nagrody: 16 zadań, a komplet z aktu daje mebel do Nory. Są na mapie aktów, która też wygląda inaczej.
-- **Misja Barona.** Włam się do fabryki, ukradnij cztery części i ucieknij przed Zgniatarką. Nagroda działa już zawsze.
-- **Dwaj nowi Strażnicy.** W Akcie I losuje się teraz czterech z sześciu, więc nie wiesz, kto siedzi za pieczęcią.
-- **Nora rośnie.** Sala treningowa ze wszystkimi broniami, góra sera, album ze zdjęciami z najlepszych chwil. Mebel ma cztery wyglądy do wyboru.
-- **Zapis wyprawy.** Gra zapisuje po pieczęci, bossie i fali. Wyjdź, wróć jutro i graj dalej.
-- **We dwóch.** Kumpel dołącza w trakcie gry, wciskając Start na padzie.
-- **Walka.** Każda broń kończy kota inaczej, bossa dobijasz po swojemu, a ze wzgórza możesz skoczyć w tłum. Topór tnie po łuku, ekran trzęsie się mniej.
-- **Tryby.** W Nocy wybierasz drogę na rozstajach, na Arenie patrzy na Ciebie telebim, w Spływie czeka wodospad, a w Akcie III lawa zalewa doliny.
-- **Wygoda.** Własne klawisze, samouczek do pominięcia, gra pamięta Twój ostatni wybór, czytelniejsze karty.
+- **Jeden pixel art.** Koty, klan, Lordowie, wóz Barona, przemiany i bossowie mają teraz piksele tej samej wielkości co działka i mapa. Nic nie odstaje.
+- **Dziewięć starych kotów od nowa.** Mają nowe rysunki i pełny chód.
+- **Nora.** Postacie pasują do pokoju co do piksela, a złota poświata nie wchodzi już na Lorda.
+- Dymki nad skrzynkami są wreszcie po angielsku, gdy grasz po angielsku.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)

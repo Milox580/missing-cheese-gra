@@ -1,5 +1,12 @@
 # Co nowego w grze
 
+### Build 91 (2 stycznia 2027)
+
+- **Jeden pixel art.** Koty, klan, Lordowie, wóz Barona, przemiany i bossowie mają teraz piksele tej samej wielkości co działka i mapa. Nic nie odstaje.
+- **Dziewięć starych kotów od nowa.** Mają nowe rysunki i pełny chód.
+- **Nora.** Postacie pasują do pokoju co do piksela, a złota poświata nie wchodzi już na Lorda.
+- Dymki nad skrzynkami są wreszcie po angielsku, gdy grasz po angielsku.
+
 ### Build 90 (2 stycznia 2027)
 
 - **Nowe rysunki.** Koty, klan, czterej Lordowie z 18 strojami, wóz Barona, przemiany, RATMACHINE, bossowie na rzece i prawie wszystkie meble. Jeden styl i pełna animacja.
