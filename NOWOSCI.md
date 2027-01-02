@@ -1,5 +1,17 @@
 # Co nowego w grze
 
+### Build 89 (2 stycznia 2027)
+
+- **Nowy początek.** Pierwsza gra zaczyna się w RATMACHINE, robocie z pralki. Po 20 sekundach się rozpada, a Ty masz go odbudować. Bez klikania po menu.
+- **Głupie połączenia.** Jest ich 12. Dwie rzeczy zebrane w jednej grze robią razem coś, czego nikt się nie spodziewa. Gdy karta świeci znakiem zapytania, bierz ją. Odkryte zapisują się w Dzienniku.
+- **Zostajesz?** Po wygranej możesz iść do domu albo zostać. Wygrana i tak jest Twoja, a koty rosną, aż Cię zjedzą.
+- **We dwóch.** Stań obok kumpla i wciśnij E albo X, żeby rzucić nim w tłum. Gdy buduje gracz 2, czas zatrzymuje się tak samo jak u gracza 1, a budowlę można ustawić dalej od siebie.
+- **Broń w łapie.** Widać ją w każdym stroju, a cios ma wreszcie prawdziwy zamach.
+- **Mniej zdarzeń, każde większe.** Jedno co około trzy minuty.
+- **Rekordy.** Gazeta po grze pokazuje największy cios i najwięcej obrażeń na sekundę.
+- **Skradanie.** Kto wpadnie trzy razy, przejdzie inaczej.
+- Szklarnia narysowana ostro, dużo lepszy angielski, wygodniejsze menu na padzie.
+
 ### Build 88 (2 stycznia 2027)
 
 - **Nowy interfejs.** Portret, pasek życia, szyld z celem i mapa są z drewna i mosiądzu. Przy liczbie szczurów wreszcie widać szczura.

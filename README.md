@@ -40,22 +40,20 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 88.
+Teraz leży tu build 89.
 
 ## Co nowego
 
-### Build 88 (2 stycznia 2027)
+### Build 89 (2 stycznia 2027)
 
-- **Nowy interfejs.** Portret, pasek życia, szyld z celem i mapa są z drewna i mosiądzu. Przy liczbie szczurów wreszcie widać szczura.
-- **Tryb Płynnie.** Masz słabszy komputer? Wciśnij F10 albo włącz go w Ustawieniach. Gra sama go zaproponuje, gdy długo zwalnia.
-- **Ser na przynętę.** F (na padzie krzyżak w dół) rzuca kawałek sera. Koty zapominają o Tobie i biją się o niego.
-- **Ryzyko.** Zakład przed walką z bossem: bez uniku albo na czas, do wygrania relikt. Są też karty na kredyt: bardzo mocne, ale po 3 minutach zjadają jedną z Twoich.
-- **Nie stój w miejscu.** Od czwartej minuty co jakiś czas nalot, podłoga z ognia albo wielki ser do zaniesienia.
-- **Po śmierci** gazeta mówi, co działa na tego, kto Cię dorwał, i do czego zabrakło najmniej. Trzeci awans zawsze daje epicką kartę.
-- **Druga strona.** Dachy mają medale za czas i ducha Twojej najlepszej ucieczki. W Mieście można doprawić straży zupę i poluzować lampę. W wielkich bitwach są karty z dużym plusem i jasnym minusem.
-- **Spływ.** Więcej działek i dwa nowe kadłuby. Szczury pomagają, ale robotę robią działa.
-- **We dwóch.** Traficie tego samego kota naraz, a dostanie wspólny cios. Na koniec każdy dostaje przydomek.
-- **Dźwięki.** Krótsze wybuchy, nowy sztylet i ciężki cios topora.
-- F9 włącza kamerę do filmików, a w Ustawieniach są znaki przy kolorach dla daltonistów.
+- **Nowy początek.** Pierwsza gra zaczyna się w RATMACHINE, robocie z pralki. Po 20 sekundach się rozpada, a Ty masz go odbudować. Bez klikania po menu.
+- **Głupie połączenia.** Jest ich 12. Dwie rzeczy zebrane w jednej grze robią razem coś, czego nikt się nie spodziewa. Gdy karta świeci znakiem zapytania, bierz ją. Odkryte zapisują się w Dzienniku.
+- **Zostajesz?** Po wygranej możesz iść do domu albo zostać. Wygrana i tak jest Twoja, a koty rosną, aż Cię zjedzą.
+- **We dwóch.** Stań obok kumpla i wciśnij E albo X, żeby rzucić nim w tłum. Gdy buduje gracz 2, czas zatrzymuje się tak samo jak u gracza 1, a budowlę można ustawić dalej od siebie.
+- **Broń w łapie.** Widać ją w każdym stroju, a cios ma wreszcie prawdziwy zamach.
+- **Mniej zdarzeń, każde większe.** Jedno co około trzy minuty.
+- **Rekordy.** Gazeta po grze pokazuje największy cios i najwięcej obrażeń na sekundę.
+- **Skradanie.** Kto wpadnie trzy razy, przejdzie inaczej.
+- Szklarnia narysowana ostro, dużo lepszy angielski, wygodniejsze menu na padzie.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
