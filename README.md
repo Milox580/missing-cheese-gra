@@ -45,15 +45,20 @@ Gra raz pyta, czy może wysyłać autorowi wyniki. Pomagają ustawić trudność
 
 Błędy gry nie wysyłają się same. Jak coś się sypnie, napisz autorowi, co robiłeś, i wyślij zrzut ekranu.
 
-Teraz leży tu build 91.
+Teraz leży tu build 92.
 
 ## Co nowego
 
-### Build 91 (2 stycznia 2027)
+### Build 92 (2 stycznia 2027)
 
-- **Jeden pixel art.** Koty, klan, Lordowie, wóz Barona, przemiany i bossowie mają teraz piksele tej samej wielkości co działka i mapa. Nic nie odstaje.
-- **Dziewięć starych kotów od nowa.** Mają nowe rysunki i pełny chód.
-- **Nora.** Postacie pasują do pokoju co do piksela, a złota poświata nie wchodzi już na Lorda.
-- Dymki nad skrzynkami są wreszcie po angielsku, gdy grasz po angielsku.
+- **Dwie nowe misje.** Na tablicy w Norze, zakładka Ratunek. Odprowadź na cmentarz wujka Czesława, który nie chce leżeć w trumnie. Albo ukradnij kotom całą wodę z łaźni i uciekaj tuż przed falą.
+- **Wyzwanie tygodnia.** Ta sama mapa, broń i utrudnienia dla wszystkich. Wynik kopiujesz jako krótki kod, wysyłasz kumplowi, a on wkleja go u siebie. Kto wyżej?
+- **Każdy tryb ma swoją sztuczkę.** Na Arenie widownia głosuje na zasady i rzuca pomidorami. W Nocy przykręcasz latarnię, żeby koty Cię zgubiły. Rdzeń ładuje moc od pokonanych kotów. Spływ zaczyna się od wyboru kursu.
+- **Akty.** Pieczęcie w Akcie I budzą się na pięć sposobów, a w Akcie II wejdziesz na dachy i skoczysz stamtąd w tłum.
+- **We dwóch.** Padnięty gracz zostaje duchem, straszy koty i zbiera ser. Gracz 2 ma w Norze własny kąt. Na Arenie ścigacie się o brawa i koronę.
+- **Drabina Koszmaru.** Wygrałeś na Koszmarze? Jest jeszcze dziesięć stopni. Każdy dokłada coś przykrego.
+- **Nora.** Jeden złom zamiast garści materiałów. Każdy Lord ma swoje miejsce. Ubranka pasują, a kolory futra i płaszcza działają na całej postaci.
+- **Mniej bałaganu.** Jedna wiadomość naraz, osiągnięcia dopiero po grze, liczby obrażeń zebrane w jedną. Miauczenie, które wracało co parę sekund, zniknęło.
+- Gra startuje od razu od menu, bez filmu na wejściu.
 
 Starsze zmiany: [NOWOSCI.md](NOWOSCI.md)
