@@ -1,5 +1,18 @@
 # Co nowego w grze
 
+### Build 90 (2 stycznia 2027)
+
+- **Nowe rysunki.** Koty, klan, czterej Lordowie z 18 strojami, wóz Barona, przemiany, RATMACHINE, bossowie na rzece i prawie wszystkie meble. Jeden styl i pełna animacja.
+- **Wyzwania.** Do wygranego aktu możesz wrócić po nagrody: 16 zadań, a komplet z aktu daje mebel do Nory. Są na mapie aktów, która też wygląda inaczej.
+- **Misja Barona.** Włam się do fabryki, ukradnij cztery części i ucieknij przed Zgniatarką. Nagroda działa już zawsze.
+- **Dwaj nowi Strażnicy.** W Akcie I losuje się teraz czterech z sześciu, więc nie wiesz, kto siedzi za pieczęcią.
+- **Nora rośnie.** Sala treningowa ze wszystkimi broniami, góra sera, album ze zdjęciami z najlepszych chwil. Mebel ma cztery wyglądy do wyboru.
+- **Zapis wyprawy.** Gra zapisuje po pieczęci, bossie i fali. Wyjdź, wróć jutro i graj dalej.
+- **We dwóch.** Kumpel dołącza w trakcie gry, wciskając Start na padzie.
+- **Walka.** Każda broń kończy kota inaczej, bossa dobijasz po swojemu, a ze wzgórza możesz skoczyć w tłum. Topór tnie po łuku, ekran trzęsie się mniej.
+- **Tryby.** W Nocy wybierasz drogę na rozstajach, na Arenie patrzy na Ciebie telebim, w Spływie czeka wodospad, a w Akcie III lawa zalewa doliny.
+- **Wygoda.** Własne klawisze, samouczek do pominięcia, gra pamięta Twój ostatni wybór, czytelniejsze karty.
+
 ### Build 89 (2 stycznia 2027)
 
 - **Nowy początek.** Pierwsza gra zaczyna się w RATMACHINE, robocie z pralki. Po 20 sekundach się rozpada, a Ty masz go odbudować. Bez klikania po menu.
